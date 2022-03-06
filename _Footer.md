@@ -1,1 +1,0 @@
-1. [Git Versioning](https://github.com/betty-gures/SWE573-Spring22/wiki/01.-Git-Versioning)
