@@ -34,15 +34,20 @@ _February 2021-February 2022 _
 
 * Designed and delivered curriculum, prepared games, graded/assed student work
 * Game 106 Game Development I: basic game development, 2D games, game design, Unity, C#
-•	Game 206 Level Design in Game Engines: Level design, modeling, texture, Unity, Blender, Photoshop
-•	Game 201 Game Development II: Advanced game development, 3D games, FPS, Unity, C#
-Architect and Software Developer, NUMENA GmbH, Germany 
-July 2021-September 2021
+* Game 206 Level Design in Game Engines: Level design, modeling, texture, Unity, Blender, Photoshop
+* Game 201 Game Development II: Advanced game development, 3D games, FPS, Unity, C#
+
+## **Architect and Software Developer**, NUMENA GmbH, Germany 
+
+_July 2021-September 2021_
+
 Interdisciplinary design studio designing/ coding physical and virtual spaces experiences and tools
-•	Created a VR Tool for Architects to model virtual environments
-•	Designed a real-world architectural project, and the corresponding virtual environment, both of which were successfully sold to customers
-Architect and Software Developer Intern, NUMENA GmbH, Germany    
-September 2020-February 2021	
-•	Created an AR game for Franziskanermuseum, Germany
-•	Designed UI interfaces, coded puzzle games, and took place in AR setup in Unity with the Vuforia SDK
+* Created a VR Tool for Architects to model virtual environments
+* Designed a real-world architectural project, and the corresponding virtual environment, both of which were successfully sold to customers
+
+**Architect and Software Developer Intern**, NUMENA GmbH, Germany    
+
+_September 2020-February 2021_	
+* Created an AR game for Franziskanermuseum, Germany
+* Designed UI interfaces, coded puzzle games, and took place in AR setup in Unity with the Vuforia SDK
 
