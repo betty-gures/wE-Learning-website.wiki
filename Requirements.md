@@ -5,11 +5,11 @@
 ## Membership and Registration:
 |**Requirements** | **Right** | **Wrong** | **Needs Edit** |
 |:------------------|:-----|:-------|:-----|
-|Authenticated users can edit the platform. Members, who are real people, form the community.||||
+|Authenticated users can add resources to the platform. Members, who are real people, form the community.||||
 |Guest users can monitor all of the learning subpages and their contents.||||
 |Guests shall be able to search for learning topics.||||
-|Guests shall not be able to see members participating in the events.||||
-|Guests shall not be able to attend public events accepting limited members.||||
+|Guests shall not be able to see the members of the learning topic groups.||||
+|Guests shall not be able to add resources to the platform.||||
 |Guests shall not be able to officially attend public events accepting unlimited people.||||
 |Guests shall see registration advice to the application.||||
 |In order to be authenticated, users should follow a sign-up process.||||
