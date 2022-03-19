@@ -7,4 +7,10 @@ During this lecture, the project content details have been announced for the fir
 
 * The project shall not be confused with traditional types of online learning platforms like coursera or udemy, as this is not a personal journey but a shared experience.
 
+* Users can create their own environments for learning (learning spaces)
+
+* The learning topics will have roadmaps (somewhat similar to curriculum, but less formal)
+
+* Users will be able to post on the learning spaces   
+
  
