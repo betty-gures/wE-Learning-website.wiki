@@ -1,5 +1,4 @@
-
-![image](https://user-images.githubusercontent.com/60520606/159118209-50efab20-0b90-424e-9f49-a57a04098282.png)
+<img src="https://user-images.githubusercontent.com/60520606/159137993-7ba65e42-6b34-4bfd-a2e6-334a5815654d.gif" width="80" height="80">
 
 **Wiki [Home](https://github.com/betty-gures/SWE573-Spring22/wiki)**
 
@@ -37,7 +36,7 @@
 ***
 
 
-<img src="https://user-images.githubusercontent.com/60520606/159137891-2531015e-c096-4fd2-a9c1-3c96ab33cab0.gif" width="100" height="100">
+<img src="https://user-images.githubusercontent.com/60520606/159137891-2531015e-c096-4fd2-a9c1-3c96ab33cab0.gif" width="80" height="80">
 
 
 **Requirements**
