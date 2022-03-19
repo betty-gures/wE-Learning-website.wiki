@@ -5,7 +5,7 @@
 ## Membership and Registration:
 |**Requirements** | **Right** | **Wrong** | **Needs Edit** |
 |:------------------|:-----|:-------|:-----|
-|Authenticated users can use the platform. Members, who are real people, form the community.||||
+|Authenticated users can edit the platform. Members, who are real people, form the community.||||
 |Guest users can monitor all of the learning subpages and their contents.||||
 |Guests shall be able to search for learning topics.||||
 |Guests shall not be able to see members participating in the events.||||
