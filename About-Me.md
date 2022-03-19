@@ -37,7 +37,7 @@ _February 2021-February 2022 _
 * Game 206 Level Design in Game Engines: Level design, modeling, texture, Unity, Blender, Photoshop
 * Game 201 Game Development II: Advanced game development, 3D games, FPS, Unity, C#
 
-## **Architect and Software Developer**, NUMENA GmbH, Germany 
+**Architect and Software Developer**, NUMENA GmbH, Germany 
 
 _July 2021-September 2021_
 
