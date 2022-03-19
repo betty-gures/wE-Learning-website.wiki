@@ -3,4 +3,8 @@
 
 During this lecture, the project content details have been announced for the first time
 
-* The project is about co-learning 
+* The project is about co-learning, meaning that it is about an online community of people who "love to learn" and have special topics of interest, are willing to share and receive information related to the respective topics.
+
+* The project shall not be confused with traditional types of online learning platforms like coursera or udemy, as this is not a personal journey but a shared experience.
+
+ 
