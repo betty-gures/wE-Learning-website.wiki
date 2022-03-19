@@ -31,5 +31,28 @@ During this lecture, the project content details have been announced for the fir
 
 * learning pages can be moderated or not (public and private pages)
 
-* public pages can be 
+* all visitors can join and add resources to public pages
+
+* private pages require join request. The admin/owner/creator of the page may evaluate and give access
+
+* creator of space/ moderator will determine if the pages are public or private
+
+* learning pages can be switched from public to private and vice-versa
+
+* users will have profiles
+
+* activity stream will display the recent activity (of the users that we follow or the recently opened learning pages)
+
+* how do people learn? learning styles, fast forward or slow; video resources or written etc.
+
+* other learning websites/apps to be analysed: coursera, khan academy, udemy, skillshare; which features can be used for the project?
+
+* members of the learning pages are offered different tools and they can share videos, animations, texts, documents, images etc.
+
+* there must be a ranking system
+
+* users must be able to express their impression related to a source- voting or ranking system required
+
+* note taking styles of different types of users must be considered
+
  
