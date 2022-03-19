@@ -1,4 +1,4 @@
- ![image](https://user-images.githubusercontent.com/60520606/159118209-50efab20-0b90-424e-9f49-a57a04098282.png)
+![image](https://user-images.githubusercontent.com/60520606/159118209-50efab20-0b90-424e-9f49-a57a04098282.png)
 
 
 
@@ -10,7 +10,7 @@
 ***
 
 
- ![image](https://user-images.githubusercontent.com/60520606/159118165-4ad85b9b-9a71-4b18-80f7-05c56d63b803.png)
+![image](https://user-images.githubusercontent.com/60520606/159118165-4ad85b9b-9a71-4b18-80f7-05c56d63b803.png)
 
 
 **Lecture notes**
@@ -21,7 +21,7 @@
 ***
 
 
- <img src="https://media.istockphoto.com/vectors/doodlestyle-todo-list-a-checklist-to-mark-a-task-as-completed-the-is-vector-id1249999453?k=20&m=1249999453&s=170667a&w=0&h=JOWPkr_8e5rpDu_z3qvl9UCr4A9jLW8PvSLI8ERWMGs=" width="60" height="60"> 
+![image](https://user-images.githubusercontent.com/60520606/159118229-6bb0b357-26ae-4264-afa5-0b38a4fee0bf.png)
 
 
 **Requirements**
