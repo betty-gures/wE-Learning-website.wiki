@@ -16,7 +16,7 @@
 
 **Documentation and Research**
 
-* [Research on Git](https://github.com/betty-gures/SWE573-Spring22/wiki)
+* [Research on Git](https://github.com/betty-gures/SWE573-Spring22/wiki/Research-on-Git)
 * [Research on Wikidata](https://github.com/betty-gures/SWE573-Spring22/wiki)
 
 ***
