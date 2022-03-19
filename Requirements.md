@@ -29,15 +29,7 @@
 |Platform users are equal and from an idealistic community of people who love to learn, so there should not be any commercial uses.||||
 |General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior||||
 |Whenever user doesn't follow any of these rules, they are flagged as inappropriate. If there are more flags, admins can remove user from system.||||
-|||||
-|"New Comers" to systems are promoted by reminders.||||
-|There are "Badges" for level of users. "Mentor" badged users interact with community, help "new comers" to make new friends.||||
 |Application shall keep personal data properly in accordance with KVKK||||
-| **Below Requirements to be elicitated with PO** ||||
-|Badges shall consist of Master Event Organizer, Great Mentor for Novices, Great Service Provider.||||
-|Master Event Organizer badge shall be deserved after organizing 30+ events.||||
-|Great Mentor for Novices badge shall be deserved after taking 10+ services from novice members.||||
-|Great Service Provider badge shall be deserved after giving 30+ services and having reputation points 4/5.||||
 
 
 ## Administration of Platform:
