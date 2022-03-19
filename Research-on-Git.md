@@ -3,9 +3,9 @@
 
 ## Useful Resources:
 
-* [GIT CHEAT SHEET](https://education.github.com/git-cheat-sheet-education.pdf)
+* [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 
-* [link 2](https://ourcodingclub.github.io/tutorials/git/)
+* [Intro to Github](https://ourcodingclub.github.io/tutorials/git/)
 
 * [link 2](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
 
