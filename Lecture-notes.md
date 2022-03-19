@@ -7,10 +7,22 @@ During this lecture, the project content details have been announced for the fir
 
 * The project shall not be confused with traditional types of online learning platforms like coursera or udemy, as this is not a personal journey but a shared experience.
 
-* Users can create their own environments for learning (learning spaces)
+* Users can create their own environments for learning (to be referred here as **learning spaces**)
 
 * The learning topics will have roadmaps (somewhat similar to curriculum, but less formal)
 
-* Users will be able to post on the learning spaces   
+* Users will be able to post on the learning spaces; They might add any type of **resource ** that they wish (images, texts, documents, links, videos)
+
+* The learning spaces  can be connected among each other if the topics are similar
+
+* Users shall be able to search for topics and find the learning pages of that topic
+
+* Users can identify resources, introduce resources, communicate about them
+
+* Users should be able to track personal progress
+
+* Main intention/idea is to know - learn - teach
+
+* 
 
  
