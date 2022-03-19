@@ -1,5 +1,8 @@
 #  Requirements Elicitation
 
+![complete](https://user-images.githubusercontent.com/60520606/159137673-55d879f8-dcbf-4482-bc45-2aabd95f929b.gif)
+
+
 ## V1. First draft of requirements:
 
 ## Membership and Registration:
