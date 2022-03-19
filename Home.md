@@ -22,7 +22,7 @@ This project is about developing a **platform** where people can _learn_, _teach
 ### Development Phases
 
 ![image](https://user-images.githubusercontent.com/60520606/159118728-18c1c14d-97fe-4682-a17f-e947543c4a59.png)
-1. Firstly the [**requirements elicitations**](https://github.com/betty-gures/SWE573-Spring22/wiki) will be determined, which can be regarded as the most essential phases of the project.
+1. Firstly the [**requirements**](https://github.com/betty-gures/SWE573-Spring22/wiki) will be determined, which can be regarded as the most essential phases of the project.
 
 2. After gathering the **final requirements**, the next step will be to draw the [**diagrams**](https://github.com/betty-gures/SWE573-Spring22/wiki)(use-case diagram, class diagram and sequence diagrams)
 
