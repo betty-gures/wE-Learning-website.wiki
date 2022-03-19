@@ -10,7 +10,7 @@
 ***
 
 
- <img src="user-images.githubusercontent.com/60520606/159117991-2a537b04-e388-4489-9f4a-e58763681901.png" width="50" height="50"> 
+ <![image](https://user-images.githubusercontent.com/60520606/159118165-4ad85b9b-9a71-4b18-80f7-05c56d63b803.png)> 
 
 
 **Lecture notes**
