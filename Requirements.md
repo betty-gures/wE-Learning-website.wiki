@@ -62,7 +62,7 @@
 |:------------------|:-----|:-------|:-----|
 |Platform will be a web application having frontend and backend. ||||
 |System should be capable of giving service for millions of users. As prototype, capacity for fewer is ok.||||
-|The community consists of members, their services, and events. Mutually providing and taking services, members maintain their existence in the community.||x||
+|The community consists of members, their services, and events. Mutually providing and taking services, members maintain their existence in the community.||||
 |The currency of the community is hour. Members begin their journey in the community with an initial amount of this currency. During their journey in the community, they spend their hours when they take service and they earn hours when they provide a service.||||
 |Community system shall compensate the half amount of the service cost for members who attend a newcomer's first two services.||||
 |A new member shall initially have 5 hours to take services (could be parametric, and be updated by admin as needed)||||
@@ -70,7 +70,7 @@
 |Users shall only be able to offer services, whenever their credits had been reseted by the admin.||||
 |Users shall not be able to request for joining an offered service in case they do not have enough credit.||||
 |Credit limit is max 15 hours, so credits can be between 0 to 15.||||
-|Users shall be able to only offer up to 10 services before they join other peoples’services. (could be parametric)|x||x|
+|Users shall be able to only offer up to 10 services before they join other peoples’services. (could be parametric)||||
 |||||
 |**Service Creation (offering and event) and Amendments**| **Right** | **Wrong** | **Needs Edit** |
 |Users can offer services to other signed community members by creating offerings in system.||||
@@ -97,7 +97,7 @@
 |- Events shall have a description.||||
 |- Events shall have a start date.||||
 |- Events shall have an end date.||||
-|- Events shall have a weekly/monthly/yearly/one-time repetition term.||x||
+|- Events shall have a weekly/monthly/yearly/one-time repetition term.||||
 |- Events shall have participants.||||
 |- Events shall have an optional participant limit.||||
 |In order to dicipline participation for these non-credit activities, a deposit amount is deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser||||
