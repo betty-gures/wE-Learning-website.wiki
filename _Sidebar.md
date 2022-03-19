@@ -7,9 +7,11 @@
 ***
 
 ![image](https://user-images.githubusercontent.com/60520606/159118832-f60989a6-e07e-413e-83fd-244f540492bd.png)
+
 **About me**
-*[About me](https://github.com/betty-gures/SWE573-Spring22/wiki)*
-*[Continuous activity report](https://github.com/betty-gures/SWE573-Spring22/wiki/Continuous-Activity-Report)*
+
+*[About me](https://github.com/betty-gures/SWE573-Spring22/wiki)
+*[Continuous activity report](https://github.com/betty-gures/SWE573-Spring22/wiki/Continuous-Activity-Report)
 
 
 ***
