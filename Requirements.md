@@ -90,88 +90,88 @@
 |Service offerer shall be able to set a deadline for requesting to join her/his offered activity.||||
 |When a service is canceled by its owner, credits paid by the participant members shall be refunded to them.||||
 |When a service is canceled by its owner, credits paid for the service to the owner shall be subtracted with the credit of service.||||
-|Cancelled services shall be able to be seen on the timeline with the status canceled.||x||
-|Users can create social events as a non-credit activity.|x|x|x|
-|- Events shall have a location.||x||
-|- Events shall have a title.||x||
-|- Events shall have a description.||x||
-|- Events shall have a start date.||x||
-|- Events shall have an end date.||x||
+|Cancelled services shall be able to be seen on the timeline with the status canceled.||||
+|Users can create social events as a non-credit activity.||||
+|- Events shall have a location.||||
+|- Events shall have a title.||||
+|- Events shall have a description.||||
+|- Events shall have a start date.||||
+|- Events shall have an end date.||||
 |- Events shall have a weekly/monthly/yearly/one-time repetition term.||x||
-|- Events shall have participants.||x||
-|- Events shall have an optional participant limit.||x||
-|In order to dicipline participation for these non-credit activities, a deposit amount is deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser|x||x|
-|Users shall not get any punishments for not showing up to the events.|||x|
+|- Events shall have participants.||||
+|- Events shall have an optional participant limit.||||
+|In order to dicipline participation for these non-credit activities, a deposit amount is deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser||||
+|Users shall not get any punishments for not showing up to the events.||||
 |||||
-|Events shall have a rate.||x||
-|Users shall be able to create events with time, location, duration and optionally number of people allowed.|||x|
-|Services shall have a rate.||x||
-|Users shall be able to offer services together.|||x|
-|Users can create an offering as a group-event, however, user doesn't get total time credits of all participants.|x|||
-|Events shall have privacy options with options public/private.||x||
-|Events shall have an optional participant picking option.||x||
+|Events shall have a rate.||||
+|Users shall be able to create events with time, location, duration and optionally number of people allowed.||||
+|Services shall have a rate.||||
+|Users shall be able to offer services together.||||
+|Users can create an offering as a group-event, however, user doesn't get total time credits of all participants.||||
+|Events shall have privacy options with options public/private.||||
+|Events shall have an optional participant picking option.||||
 |||||
 |**Search**|  **Right** | **Wrong** | **Needs Edit** |
-|Users can search and find services at platform by a keyword, the result shall consist of services, events, members related to the keyword.|x|x||
+|Users can search and find services at platform by a keyword, the result shall consist of services, events, members related to the keyword.||||
 |The search function shall not work case sensitive.||||
 |Users can filter the search result by providing filter areas like credits date etc.||||
 |Users shall filter search results with type.||||
-|Platform offers services according to availability of time credits after user searches events in system.|x|||
-|Users shall be able to do add the services they need, to the platform in case no one is offering it, this way other users can get triggered and offer these services.||x|x|
-|Services searched but not found by members shall be displayed on a board to whole members.||x||
+|Platform offers services according to availability of time credits after user searches events in system.||||
+|Users shall be able to do add the services they need, to the platform in case no one is offering it, this way other users can get triggered and offer these services.||||
+|Services searched but not found by members shall be displayed on a board to whole members.||||
 |||||
 |**Profile Management and Friendship**| **Right** | **Wrong** | **Needs Edit** |
-|Members shall be able to follow each other.||x||
-|Members shall be able to see their following and follower members.||x||
-|Members shall have a page, on which their services are represented.||x||
-|Members shall be able to see upcoming and past events.|||x|
-|Members shall be able to see attendees of upcoming and past events.|||x|
-|Members shall be able to see the services offered by their following friends.||x|x|
-|Members shall be able to see the activities and events, taken by their following friends.|||x|
-|Members shall be able to see the activities that might be interesting to them based on their profiles.|||x|
-|Members shall have an option for not sharing their joint activities with others.|||x|
-|Members shall be able to see services offered by new comers.|||x|
-|Members shall be able to send messages to each other via the application.||x||
-|Members shall be able to send emails to each other via the application.||x||
-|Members shall be able to see each person’s and each activity’s reviews and rates.|||x|
-|Users shall be able to exchange contact information after agreeing on a service.|||x|
+|Members shall be able to follow each other.||||
+|Members shall be able to see their following and follower members.||||
+|Members shall have a page, on which their services are represented.||||
+|Members shall be able to see upcoming and past events.||||
+|Members shall be able to see attendees of upcoming and past events.||||
+|Members shall be able to see the services offered by their following friends.||||
+|Members shall be able to see the activities and events, taken by their following friends.||||
+|Members shall be able to see the activities that might be interesting to them based on their profiles.||||
+|Members shall have an option for not sharing their joint activities with others.||||
+|Members shall be able to see services offered by new comers.||||
+|Members shall be able to send messages to each other via the application.||||
+|Members shall be able to send emails to each other via the application.||||
+|Members shall be able to see each person’s and each activity’s reviews and rates.||||
+|Users shall be able to exchange contact information after agreeing on a service.||||
 |||||
 |**Notification**|  **Right** | **Wrong** | **Needs Edit** |
-|System should notifications when any transaction happens about user related features|x|x|x|
-|Participant members of the event shall be notified when the event owner cancels the event.||x||
-|Members shall be notified of the upcoming events they participate in.||x||
-|Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.|||x|
+|System should notifications when any transaction happens about user related features||||
+|Participant members of the event shall be notified when the event owner cancels the event.||||
+|Members shall be notified of the upcoming events they participate in.||||
+|Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.||||
 |||||
 |**Request and Assignment**|  **Right** | **Wrong** | **Needs Edit** |
-|Users should apply for services. They can apply multiple times, however their application is limited according to their credits.|x||x|
+|Users should apply for services. They can apply multiple times, however their application is limited according to their credits.||||
 |When users apply, their credit is blocked for the amount required for offering.|x|||
-|There is an approval process for offering users. He/she checks applications and decide on user to get service.|x|x|x|
+|There is an approval process for offering users. He/she checks applications and decide on user to get service.||||
 |Users can decline its service attendees||||
-|If user is not selected for offering, his/her blocked credit is returned back to user.|x|||
-|Appointments can be cancelled affecting reputation point.|x|||
+|If user is not selected for offering, his/her blocked credit is returned back to user.||||
+|Appointments can be cancelled affecting reputation point.||||
 |Users can list their service attendees||||
 |||||
 |**Handshaking**|  **Right** | **Wrong** | **Needs Edit** |
-|After service occurs, users evaluate each other by rating and give comments on below affecting reputation points.|x|x|x|
-|- punctuality of participation: ontime / late / cancel|x|||
-|- content|x|||
-|- personal views|x|||
-|Members shall be able to vote for an event between scores 1 and 5.||x||
-|Reputation point of members shall be the average rate of all services and events a member owns.||x||
-|Service offerer shall be able to receive the promised credits only after the activity, when she/he claims that service had been successfully offered on the promised conditions and service taker approves that service had been successfully received.|||x|
-|Reputation scoring is based on whether service is taken/given. If a user doesn't follow a scheduled appointment, or cancel last minute, reputation score is decreased.|x|||
+|After service occurs, users evaluate each other by rating and give comments on below affecting reputation points.||||
+|- punctuality of participation: ontime / late / cancel||||
+|- content||||
+|- personal views||||
+|Members shall be able to vote for an event between scores 1 and 5.||||
+|Reputation point of members shall be the average rate of all services and events a member owns.||||
+|Service offerer shall be able to receive the promised credits only after the activity, when she/he claims that service had been successfully offered on the promised conditions and service taker approves that service had been successfully received.||||
+|Reputation scoring is based on whether service is taken/given. If a user doesn't follow a scheduled appointment, or cancel last minute, reputation score is decreased.||||
 |||||
-|Members shall be able to vote for events they attended.||x||
-|Members shall be able to vote for services they attended.||x||
-|Members shall be able to comment for services they receive.||x||
-|Voting for services members receive shall be optional.||x||
-|Voting for events members attend shall be optional.||x||
-|Commenting on services members receive shall be optional.||x||
-|Commenting on events members attend shall be optional.||x||
+|Members shall be able to vote for events they attended.||||
+|Members shall be able to vote for services they attended.||||
+|Members shall be able to comment for services they receive.||||
+|Voting for services members receive shall be optional.||||
+|Voting for events members attend shall be optional.||||
+|Commenting on services members receive shall be optional.||||
+|Commenting on events members attend shall be optional.||||
 |||||
 |**Timeline Management**| **Right** | **Wrong** | **Needs Edit** |
-|Platform should have a timeline for users, so users can be updated on recent events, interested topics, and “New Comers” joining to system.|x|x||
-|Cancelled events shall be able to be seen on the timeline with the status canceled.||x||
+|Platform should have a timeline for users, so users can be updated on recent events, interested topics, and “New Comers” joining to system.||||
+|Cancelled events shall be able to be seen on the timeline with the status canceled.||||
 
 ## V1. Elicitation Questions
 
