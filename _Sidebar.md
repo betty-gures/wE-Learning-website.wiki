@@ -42,7 +42,7 @@
 
 **Requirements**
 
-* [Requirements and elicitation questions](https://github.com/betty-gures/SWE573-Spring22/wiki)
+* [Requirement elicitation](https://github.com/betty-gures/SWE573-Spring22/wiki/Requirements)
 
 ***
 
