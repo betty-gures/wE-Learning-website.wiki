@@ -16,6 +16,8 @@
 
 ### SETUP
 
+* `git init` >>> starts a repository (initializes empty Git repository in the directory)
+
 Configuring user information used across all local repositories
 
 git config --global user.name “[firstname lastname]”
