@@ -15,7 +15,7 @@
 
 ## Introduction to Git 
 
-Version control is used for recording changes and getting them back later. In real life, people control the files and sometimes dublicate them with moving to another folder just to get a versioning process. For software development cycle, VCS is created to check the versions easily. Centralized Version Control Systems allows to work together with many people and have several versions on the system. Because this type also has some problems which makes collaborators not be able to add new version, Distributes Version Control Systems (DVCS) are created. Git is an example of these DVCS. It allows to see all the history. Cloning option also gives all history's copy.
+Version control is used to keep track of changes and retrieve them later. People control files in real life and occasionally duplicate them by transferring them to a different folder only to acquire a versioning procedure. VCS was established for the software development cycle to make it easier to check the versions. Working with several persons and having multiple versions on the system is possible with centralized version control systems. Because this sort of system has several flaws that prevent collaborators from adding new versions, Distributed Version Control Systems (DVCS) were developed. Git is an example of a distributed version control system (DVCS). It allows you to view all of your history. The cloning option also copies all of your history.
 
 ## Introduction to Github 
 
