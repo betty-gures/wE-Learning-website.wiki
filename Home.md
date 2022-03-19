@@ -11,7 +11,7 @@ This wiki is made for SWE 573 course assignment. Here, Betül Güreş is documen
 
 ### Project description
 
-![image](https://user-images.githubusercontent.com/60520606/159118694-7df5666b-7c17-40e1-b2ef-a7222294aca4.png)
+![image](https://user-images.githubusercontent.com/60520606/159118707-197d0812-4ccc-4e5b-90ba-928699dd5598.png)
 
 This project is about developing a **platform** where people can _learn_, _teach_ and _socialize_, completely for **free**. On this platform, members can create pages about topics they are learning about and post all kinds of resourses and learning materials. The learning subjects can be of any kind, such as cooking, coding or even fixing a door, and other members can join these pages to learn new things.
 ***
