@@ -14,11 +14,13 @@
 * [Git — Version Control System](https://towardsdatascience.com/git-version-control-system-666a1ffd85d3)
 
 
-### SETUP
+### Setup
+
+Configuring user information used across all local repositories
+
 
 * `git init` >>> starts a repository (initializes empty Git repository in the directory)
 
-Configuring user information used across all local repositories
 
 git config --global user.name “[firstname lastname]”
 
