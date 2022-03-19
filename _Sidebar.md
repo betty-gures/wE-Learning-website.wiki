@@ -26,7 +26,7 @@
 
 **Requirements**
 
-* [Refined requirements v1](https://github.com/betty-gures/SWE573-Spring22/wiki)
+* [Requirements and elicitation questions](https://github.com/betty-gures/SWE573-Spring22/wiki)
 
 ***
 
