@@ -6,8 +6,8 @@
 |**Requirements** | **Right** | **Wrong** | **Needs Edit** |
 |:------------------|:-----|:-------|:-----|
 |Authenticated users can use the platform. Members, who are real people, form the community.||||
-|Guest users can monitor the most popular upcoming public events,  recent events, what kind of services provided, basic offerings and what's going on at society.||||
-|Guests shall be able to search for services, events, members, locations.||||
+|Guest users can monitor all of the learning subpages and their contents.||||
+|Guests shall be able to search for learning topics.||||
 |Guests shall not be able to see members participating in the events.||||
 |Guests shall not be able to attend public events accepting limited members.||||
 |Guests shall not be able to officially attend public events accepting unlimited people.||||
