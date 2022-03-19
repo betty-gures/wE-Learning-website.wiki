@@ -1,0 +1,62 @@
+ <img src="https://thumbs.dreamstime.com/b/hand-drawn-home-icon-doodle-sketch-style-decoration-element-isolated-white-background-flat-design-vector-illustration-eleme-128766273.jpg" width="60" height="60"> 
+
+
+
+
+
+**Wiki [Home](https://github.com/ossarioglu/SWE574-Group2/wiki)**
+
+
+***
+
+
+ <img src="https://365psd.com/images/istock/previews/2417/24171123-newspaper-sketch.jpg" width="50" height="50"> 
+
+
+**Meetings' highlights**
+
+* [7/03/22](https://github.com/ossarioglu/SWE574-Group2/wiki/Meetings'-highlights#80322)
+
+* [8/03/22](https://github.com/ossarioglu/SWE574-Group2/wiki/Meetings'-highlights#80322)
+
+***
+
+
+ <img src="https://media.istockphoto.com/vectors/doodlestyle-todo-list-a-checklist-to-mark-a-task-as-completed-the-is-vector-id1249999453?k=20&m=1249999453&s=170667a&w=0&h=JOWPkr_8e5rpDu_z3qvl9UCr4A9jLW8PvSLI8ERWMGs=" width="60" height="60"> 
+
+
+**Requirements**
+
+* [Refined requirements v1](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Refined-Requirements-v1)
+* [New Semester requirements v1](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/New-Semester-Requirements-v1)
+
+***
+
+
+ <img src="https://media.istockphoto.com/vectors/bar-chart-3d-effect-drawing-vector-id1153640369?k=20&m=1153640369&s=612x612&w=0&h=1ptmIU-t8ma0YmlobZbLGgEVX4vL_hitaebYZIgGQ4o=" width="60" height="60"> 
+
+
+**Diagrams**
+
+* [Diagrams](https://github.com/ossarioglu/SWE574-Group2/wiki/Diagrams) 
+
+***
+
+
+ <img src="https://media.istockphoto.com/vectors/hand-drawn-icon-of-difference-brushes-palette-tube-of-paint-isolated-vector-id1265222940?k=20&m=1265222940&s=170667a&w=0&h=GaZ37IK78E89W2JVifGq2J-Bj_OrlfBJls8-pMPo00I=" width="70" height="70"> 
+
+
+**Mockups**
+
+* [Mockups](https://github.com/ossarioglu/SWE574-Group2/wiki/Mockups)
+* [SWE 573 samples](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Teammates'-mockup-samples)
+***
+
+
+ <img src="https://thumbs.dreamstime.com/b/film-doodle-icon-vector-illustration-color-164465324.jpg" width="70" height="70"> 
+
+
+**Use-Case Model**
+
+* [Use-Case Model](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Use-Case-Model)
+
