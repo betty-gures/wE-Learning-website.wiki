@@ -4,10 +4,7 @@
 ## Useful Resources:
 
 * [Official Wikidata Link](https://www.wikidata.org/wiki/Wikidata:Main_Page)
-
-
-links for video resources:
-https://www.youtube.com/watch?v=ERICpqHH7Nw
+* [Video on The Basics of Wikidata](https://www.youtube.com/watch?v=ERICpqHH7Nw)
 
 ### Introduction
 
