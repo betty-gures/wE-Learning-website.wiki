@@ -10,7 +10,7 @@
 
 **About me**
 
-* [About me](https://github.com/betty-gures/SWE573-Spring22/wiki)
+* [About me](https://github.com/betty-gures/SWE573-Spring22/wiki/About-Me)
 * [Continuous activity report](https://github.com/betty-gures/SWE573-Spring22/wiki/Continuous-Activity-Report)
 
 
