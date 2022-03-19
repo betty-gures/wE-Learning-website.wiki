@@ -27,7 +27,7 @@ _February 2022-Ongoing_
 * Helped game design team find original game ideas 
 * Became an intermediator between the developers, artists and designers
 
-**
+***
 
 **Instructor**, Digital Game Design Department, Bilgi University, Turkey 
 
@@ -37,6 +37,7 @@ _February 2021-February 2022_
 * Game 106 Game Development I: basic game development, 2D games, game design, Unity, C#
 * Game 206 Level Design in Game Engines: Level design, modeling, texture, Unity, Blender, Photoshop
 * Game 201 Game Development II: Advanced game development, 3D games, FPS, Unity, C#
+***
 
 **Architect and Software Developer**, NUMENA GmbH, Germany 
 
@@ -45,6 +46,8 @@ _July 2021-September 2021_
 Interdisciplinary design studio designing/ coding physical and virtual spaces experiences and tools
 * Created a VR Tool for Architects to model virtual environments
 * Designed a real-world architectural project, and the corresponding virtual environment, both of which were successfully sold to customers
+
+***
 
 **Architect and Software Developer Intern**, NUMENA GmbH, Germany    
 
