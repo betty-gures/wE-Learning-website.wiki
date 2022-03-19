@@ -5,7 +5,7 @@ email: fatma.betul.gures@gmail.com
 [Linkedin Profile](https://www.linkedin.com/in/fatma-betul-gures/)
 ***
 
-* I am an **architect** and junior software developer working in the gaming industry.
+* I am an **architect** and **junior software developer** working in the gaming industry.
 * I am an enthusiast of game design and development as well as VR/AR applications.
 * I am curious about innovative ways of combining design and code.
 
