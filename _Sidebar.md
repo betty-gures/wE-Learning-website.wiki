@@ -54,7 +54,7 @@
 ***
 
 
- <img src="https://thumbs.dreamstime.com/b/film-doodle-icon-vector-illustration-color-164465324.jpg" width="70" height="70"> 
+ ![image](https://user-images.githubusercontent.com/60520606/159118664-c06820d2-7d54-4c62-8f3a-250565033545.png)
 
 
 **Use-Case Model**
