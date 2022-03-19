@@ -1,3 +1,8 @@
+
+![image](https://user-images.githubusercontent.com/60520606/159121631-9fe3ddca-1d78-4fba-b3b1-e4844736ee07.png)
+
+# Useful Resources:
+
 [GIT CHEAT SHEET](https://education.github.com/git-cheat-sheet-education.pdf)
 
 ### SETUP
