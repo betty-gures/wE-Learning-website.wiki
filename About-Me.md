@@ -27,6 +27,7 @@ _February 2022-Ongoing_
 * Helped game design team find original game ideas 
 * Became an intermediator between the developers, artists and designers
 
+**
 
 **Instructor**, Digital Game Design Department, Bilgi University, Turkey 
 
