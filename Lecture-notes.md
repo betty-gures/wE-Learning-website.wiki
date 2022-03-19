@@ -11,7 +11,7 @@ During this lecture, the project content details have been announced for the fir
 
 * The learning topics will have roadmaps (somewhat similar to curriculum, but less formal)
 
-* Users will be able to post on the learning spaces; They might add any type of **resource ** that they wish (images, texts, documents, links, videos)
+* Users will be able to post on the learning spaces; They might add any type of **resource** that they wish (images, texts, documents, links, videos)
 
 * The learning spaces  can be connected among each other if the topics are similar
 
