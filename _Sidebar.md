@@ -1,5 +1,5 @@
 
-![image](https://user-images.githubusercontent.com/60520606/159118377-e368d19d-0d29-4d2c-a74c-f0cd0c7203b8.png)
+![image](https://user-images.githubusercontent.com/60520606/159118832-f60989a6-e07e-413e-83fd-244f540492bd.png)
 
 **About [Me](https://github.com/betty-gures/SWE573-Spring22/wiki)**
 
