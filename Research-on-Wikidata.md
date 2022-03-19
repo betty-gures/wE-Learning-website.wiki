@@ -8,7 +8,7 @@
 
 ***
 
-### Introduction
+## Introduction
 
 Wikidata is a free, collaborative, multilingual, secondary database, collecting structured data to provide support for Wikipedia, Wikimedia Commons, the other wikis of the Wikimedia movement, and to anyone in the world.
 
@@ -24,3 +24,14 @@ Wikidata is **a free and open knowledge base** that _can be read and edited_ by 
 Wikidata acts as **central storage** for the structured data of its Wikimedia sister projects including _Wikipedia, Wikivoyage, Wiktionary, Wikisource,_ and others.
 
 Wikidata also provides support to many other sites and services beyond just Wikimedia projects! The content of Wikidata is available under a free license, exported using standard formats, and can be interlinked to other open data sets on the linked data web.
+
+***
+
+## Basics
+
+***
+## Tools
+
+***
+### Edit Items
+
