@@ -35,7 +35,7 @@
 ***
 
 
- <img src="https://media.istockphoto.com/vectors/bar-chart-3d-effect-drawing-vector-id1153640369?k=20&m=1153640369&s=612x612&w=0&h=1ptmIU-t8ma0YmlobZbLGgEVX4vL_hitaebYZIgGQ4o=" width="60" height="60"> 
+![image](https://user-images.githubusercontent.com/60520606/159118566-a6c16f8f-be7c-4d58-8ffb-563a29bd2908.png)
 
 
 **Diagrams**
