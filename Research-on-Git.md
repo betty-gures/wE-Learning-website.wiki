@@ -3,11 +3,16 @@
 
 ## Useful Resources:
 
-[GIT CHEAT SHEET](https://education.github.com/git-cheat-sheet-education.pdf)
-[link 2](https://ourcodingclub.github.io/tutorials/git/)
-[link 2](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
-[link 2](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
-[link x](https://towardsdatascience.com/git-version-control-system-666a1ffd85d3)
+* [GIT CHEAT SHEET](https://education.github.com/git-cheat-sheet-education.pdf)
+
+* [link 2](https://ourcodingclub.github.io/tutorials/git/)
+
+* [link 2](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+
+* [link 2](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
+
+* [link x](https://towardsdatascience.com/git-version-control-system-666a1ffd85d3)
+
 
 ### SETUP
 
