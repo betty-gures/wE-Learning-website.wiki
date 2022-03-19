@@ -1,4 +1,4 @@
-# Research on Wikidata
+# Wikidata Free and Open Knowledge Base
 ![image](https://user-images.githubusercontent.com/60520606/159121988-f3da3935-da28-4694-b3fb-04ce23c77e39.png)
 
 ## Useful Resources:
