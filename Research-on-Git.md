@@ -3,15 +3,15 @@
 
 ## Useful Resources:
 
+* [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+
 * [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 
 * [Intro to Github](https://ourcodingclub.github.io/tutorials/git/)
 
-* [link 2](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+* [Git Documentation: Getting Started](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
 
-* [link 2](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
-
-* [link x](https://towardsdatascience.com/git-version-control-system-666a1ffd85d3)
+* [Git — Version Control System](https://towardsdatascience.com/git-version-control-system-666a1ffd85d3)
 
 
 ### SETUP
