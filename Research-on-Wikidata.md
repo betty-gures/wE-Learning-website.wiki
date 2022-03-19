@@ -6,7 +6,6 @@
 * [Official Wikidata Link](https://www.wikidata.org/wiki/Wikidata:Main_Page)
 * [Video on The Basics of Wikidata](https://www.youtube.com/watch?v=ERICpqHH7Nw)
 
-***
 
 ## Introduction
 
@@ -25,13 +24,17 @@ Wikidata acts as **central storage** for the structured data of its Wikimedia si
 
 Wikidata also provides support to many other sites and services beyond just Wikimedia projects! The content of Wikidata is available under a free license, exported using standard formats, and can be interlinked to other open data sets on the linked data web.
 
-***
 
 ## Basics
 
-***
 ## Tools
 
-***
 ### Edit Items
+### Query Data
+### Enhance User Interface
+### Visualize Data
+### List of Properties
+### Lexicographical Data
+### 
+
 
