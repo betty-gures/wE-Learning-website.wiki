@@ -4,7 +4,7 @@
 
 
 
-**Wiki [Home](https://github.com/betty-gures/SWE573-Spring22/wiki)**
+**Wiki [Home](https://thumbs.dreamstime.com/z/home-icon-trendy-flat-style-isolated-background-page-symbol-your-web-site-design-logo-app-ui-vector-illustration-240446086.jpg)**
 
 
 ***
