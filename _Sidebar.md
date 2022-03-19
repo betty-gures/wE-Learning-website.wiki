@@ -1,11 +1,14 @@
+
+
 <img src="https://user-images.githubusercontent.com/60520606/159137993-7ba65e42-6b34-4bfd-a2e6-334a5815654d.gif" width="80" height="80">
+
 
 **Wiki [Home](https://github.com/betty-gures/SWE573-Spring22/wiki)**
 
 
 ***
 
-![image](https://user-images.githubusercontent.com/60520606/159118832-f60989a6-e07e-413e-83fd-244f540492bd.png)
+<img src="https://user-images.githubusercontent.com/60520606/159138056-f3892230-4887-432b-9659-ec0c0d0718ef.gif" width="80" height="80">
 
 **About me**
 
