@@ -1,6 +1,7 @@
 ![image](https://user-images.githubusercontent.com/60520606/159119133-bf7d9ec0-9dd3-46e5-bf26-b525e613efd9.png)
 ### Hi! My name is Fatma Betül Güreş
 email: fatma.betul.gures@gmail.com
+
 [Linkedin Profile](https://www.linkedin.com/in/fatma-betul-gures/)
 ***
 
