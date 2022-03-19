@@ -10,7 +10,7 @@
 |Guests shall be able to search for learning topics.||||
 |Guests shall not be able to see the members of the learning topic groups.||||
 |Guests shall not be able to add resources to the platform.||||
-|Guests shall not be able to officially attend public events accepting unlimited people.||||
+|Guests shall not be able to create new learning topic subpages.||||
 |Guests shall see registration advice to the application.||||
 |In order to be authenticated, users should follow a sign-up process.||||
 |Sign-up process requires providing information below: These are mandatory fields, which needs to be filled before using service.||||
@@ -22,12 +22,11 @@
 |     - Personal interests and skills with information on "What do you know or good at?", "What would you like to learn or interested in?" ||||
 |     - A short bio||||
 |     - Location||||
-|Picture is an optional field, maybe beneficial for attacking users for your services, or getting service.||||
+|Picture is an optional field.||||
 |Members shall receive a verification email after registration.||||
 |System shall not have any approval pending process which means everyone can join the community.||||
-|Members will have 5 gift credits for the signup||||
 |Members shall be able to log in by email and password.||||
-|Platform users are equal and from an idealistic community , so services offered has no superiority against each other, and users shall not be able to sell any products.||||
+|Platform users are equal and from an idealistic community of people who love to learn, so there should not be any commercial uses.||||
 |General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior||||
 |Whenever user doesn't follow any of these rules, they are flagged as inappropriate. If there are more flags, admins can remove user from system.||||
 |||||
