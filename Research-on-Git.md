@@ -13,6 +13,21 @@
 
 * [Git — Version Control System](https://towardsdatascience.com/git-version-control-system-666a1ffd85d3)
 
+## Introduction to Git 
+
+Version control is used for recording changes and getting them back later. In real life, people control the files and sometimes dublicate them with moving to another folder just to get a versioning process. For software development cycle, VCS is created to check the versions easily. Centralized Version Control Systems allows to work together with many people and have several versions on the system. Because this type also has some problems which makes collaborators not be able to add new version, Distributes Version Control Systems (DVCS) are created. Git is an example of these DVCS. It allows to see all the history. Cloning option also gives all history's copy.
+
+## Introduction to Github 
+
+* To create a new repository, you can click on the New button in the repositories page.
+* After giving a name, you can make it public or private.
+* Adding a readme file allows you to share some information about the project. Adding a gitignore file on the other side allows you to not share unnecessary files. You can select the template for the gitignore file according to your development language.
+* After some changes, you can commit your files.
+* You can create folders and new files in your repository. It is your space to edit how you want to do.
+* To get the repository folder to your local, you can use clone option.
+* You can use the commands on the terminal to control over the repository.
+
+## Useful Git commands
 
 ### Setup
 
