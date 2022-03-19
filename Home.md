@@ -26,7 +26,7 @@ This project is about developing a **platform** where people can _learn_, _teach
 
 2. After gathering the **final requirements**, the next step will be to draw the [**diagrams**](https://github.com/betty-gures/SWE573-Spring22/wiki)(use-case diagram, class diagram and sequence diagrams)
 
-3. The third step is to create [**mockups**](https://github.com/betty-gures/SWE573-Spring22/wiki) and [**scenarios**](https://github.com/ossarioglu/SWE574-Group2/wiki/Scenarios), in order to have a vivid vision of the future product.
+3. The third step is to create [**mockups**](https://github.com/betty-gures/SWE573-Spring22/wiki) and [**scenarios**](https://github.com/betty-gures/SWE573-Spring22/wiki), in order to have a vivid vision of the future product.
 
 4. Forth step is the **implementation** phase.
 
