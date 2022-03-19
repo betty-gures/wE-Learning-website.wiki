@@ -10,7 +10,7 @@
 ***
 
 
- <img src="https://365psd.com/images/istock/previews/2417/24171123-newspaper-sketch.jpg" width="50" height="50"> 
+ <img src="https://cdn-icons-mp4.flaticon.com/512/6172/6172546.mp4" width="50" height="50"> 
 
 
 **Lecture notes**
