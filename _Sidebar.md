@@ -4,7 +4,7 @@
 
 
 
-**Wiki [Home](https://github.com/ossarioglu/SWE574-Group2/wiki)**
+**Wiki [Home](https://github.com/betty-gures/SWE573-Spring22/wiki)**
 
 
 ***
@@ -13,11 +13,10 @@
  <img src="https://365psd.com/images/istock/previews/2417/24171123-newspaper-sketch.jpg" width="50" height="50"> 
 
 
-**Meetings' highlights**
+**Lecture notes**
 
-* [7/03/22](https://github.com/ossarioglu/SWE574-Group2/wiki/Meetings'-highlights#80322)
+* [15/03/22](https://github.com/betty-gures/SWE573-Spring22/wiki/00.-Lecture-notes)
 
-* [8/03/22](https://github.com/ossarioglu/SWE574-Group2/wiki/Meetings'-highlights#80322)
 
 ***
 
@@ -27,8 +26,7 @@
 
 **Requirements**
 
-* [Refined requirements v1](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Refined-Requirements-v1)
-* [New Semester requirements v1](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/New-Semester-Requirements-v1)
+* [Refined requirements v1](https://github.com/betty-gures/SWE573-Spring22/wiki)
 
 ***
 
@@ -38,7 +36,7 @@
 
 **Diagrams**
 
-* [Diagrams](https://github.com/ossarioglu/SWE574-Group2/wiki/Diagrams) 
+* [Diagrams](https://github.com/betty-gures/SWE573-Spring22/wiki) 
 
 ***
 
@@ -48,8 +46,7 @@
 
 **Mockups**
 
-* [Mockups](https://github.com/ossarioglu/SWE574-Group2/wiki/Mockups)
-* [SWE 573 samples](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Teammates'-mockup-samples)
+* [Mockups](https://github.com/betty-gures/SWE573-Spring22/wiki)
 ***
 
 
@@ -58,5 +55,5 @@
 
 **Use-Case Model**
 
-* [Use-Case Model](https://github.com/ossarioglu/SWE574-SWEet_Dewarriors/wiki/Use-Case-Model)
+* [Use-Case Model](https://github.com/betty-gures/SWE573-Spring22/wiki)
 
