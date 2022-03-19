@@ -1,5 +1,5 @@
 # Research on Wikidata
-![image](https://user-images.githubusercontent.com/60520606/159121631-9fe3ddca-1d78-4fba-b3b1-e4844736ee07.png)
+![image](https://user-images.githubusercontent.com/60520606/159121988-f3da3935-da28-4694-b3fb-04ce23c77e39.png)
 
 ## Useful Resources:
 
