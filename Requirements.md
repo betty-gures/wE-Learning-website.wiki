@@ -5,7 +5,7 @@
 ## Membership and Registration:
 |**Requirements** | **Right** | **Wrong** | **Needs Edit** |
 |:------------------|:-----|:-------|:-----|
-|Authenticated users can use the platform. Members, who are real people, form the community.|x|x||
+|Authenticated users can use the platform. Members, who are real people, form the community.||||
 |Guests users can monitor the most popular upcoming public events,  recent events, what kind of services provided, basic offerings and what's going on at society.|x|x|x|
 |Guests shall be able to search for services, events, members, locations.|x|x|x|
 |Guests shall not be able to see members participating in the events.||x||
