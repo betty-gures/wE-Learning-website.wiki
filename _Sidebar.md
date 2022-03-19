@@ -10,7 +10,7 @@
 ***
 
 
- <img src="https://cdn-icons-mp4.flaticon.com/512/6172/6172546.mp4" width="50" height="50"> 
+ <img src="user-images.githubusercontent.com/60520606/159117991-2a537b04-e388-4489-9f4a-e58763681901.png" width="50" height="50"> 
 
 
 **Lecture notes**
