@@ -144,7 +144,7 @@
 |||||
 |**Request and Assignment**|  **Right** | **Wrong** | **Needs Edit** |
 |Users should apply for services. They can apply multiple times, however their application is limited according to their credits.||||
-|When users apply, their credit is blocked for the amount required for offering.|x|||
+|When users apply, their credit is blocked for the amount required for offering.||||
 |There is an approval process for offering users. He/she checks applications and decide on user to get service.||||
 |Users can decline its service attendees||||
 |If user is not selected for offering, his/her blocked credit is returned back to user.||||
