@@ -45,7 +45,7 @@
 ***
 
 
- <img src="https://media.istockphoto.com/vectors/hand-drawn-icon-of-difference-brushes-palette-tube-of-paint-isolated-vector-id1265222940?k=20&m=1265222940&s=170667a&w=0&h=GaZ37IK78E89W2JVifGq2J-Bj_OrlfBJls8-pMPo00I=" width="70" height="70"> 
+![image](https://user-images.githubusercontent.com/60520606/159118631-ab6460bd-ea34-4853-8faa-bb5f6eb16323.png)
 
 
 **Mockups**
