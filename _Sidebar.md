@@ -1,17 +1,26 @@
 
-![image](https://user-images.githubusercontent.com/60520606/159118832-f60989a6-e07e-413e-83fd-244f540492bd.png)
-
-**About [Me](https://github.com/betty-gures/SWE573-Spring22/wiki)**
-
-
-***
-
 ![image](https://user-images.githubusercontent.com/60520606/159118209-50efab20-0b90-424e-9f49-a57a04098282.png)
 
 **Wiki [Home](https://github.com/betty-gures/SWE573-Spring22/wiki)**
 
 
 ***
+
+![image](https://user-images.githubusercontent.com/60520606/159118832-f60989a6-e07e-413e-83fd-244f540492bd.png)
+
+**About [Me](https://github.com/betty-gures/SWE573-Spring22/wiki)**
+
+
+***
+![image](https://user-images.githubusercontent.com/60520606/159119083-37a2307a-7a97-418c-8096-71b43c7a67e5.png)
+
+**Documentation and Research**
+
+* [Research on Git](https://github.com/betty-gures/SWE573-Spring22/wiki)
+* [Research on Wikidata](https://github.com/betty-gures/SWE573-Spring22/wiki)
+
+***
+
 
 
 ![image](https://user-images.githubusercontent.com/60520606/159118165-4ad85b9b-9a71-4b18-80f7-05c56d63b803.png)
