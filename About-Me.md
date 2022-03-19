@@ -30,7 +30,7 @@ _February 2022-Ongoing_
 
 **Instructor**, Digital Game Design Department, Bilgi University, Turkey 
 
-_February 2021-February 2022 _
+_February 2021-February 2022_
 
 * Designed and delivered curriculum, prepared games, graded/assed student work
 * Game 106 Game Development I: basic game development, 2D games, game design, Unity, C#
