@@ -26,7 +26,7 @@
 **7. How will the application deal with the different learning styles of the users ?**
 > ?
 
-**8. Will the application provide an online experience only- or will there be sessions of coming together physically and learning (seminars etc.)?**
+**8. Will the application provide an online experience only- or will there be sessions of coming together physically and learning (seminars etc.)? Is there any geographical constraint ?**
 > ?
 
 **9. Who can join the system?**
@@ -44,11 +44,25 @@
 **13. A. Who will approve the applications for people who want to become a member? B. Who will approve the applications for members who want to join the private subpages?**
 > A. Admins will be responsible for this. B. The subpage creator/owner? 
 
-**14. What will be the criteria for approval?**
-> A short bio, a list of the potential services that person can offer, recommendations from existing members, a description of the motivation of that person will be asked and evaluated.
+**14. What will be the criteria for approval for people who want to become a member?**
+> A short bio, a list of interests and subjects they like to learn about, recommendations from existing members, a description of the motivation of that person will be asked and evaluated.
 
-**14. Can the subpage creator/owner turn other members into owners as well?** 
-> yes
+**15. What will be the criteria for approval for people who want to join a private subpage?**
+> This will be determined by the owner/ creator of the subpage. They might request to see some level of knowledge or may ask for a description of the motivation of that person etc.
+
+**16. Can the subpage creator/owner turn other members into owners as well?** 
+> Yes.
+
+**17. How can people can register after the approval?** 
+> A mail address, name, surname, a user name, and a password will be required for creating an account.
+
+**18. How can users find available learning topics?** 
+> There will be a search function in the app for the learning topic subpages and also a recommendation system that displays similar learning topics.
+
+**19. How can users find available learning topics?** 
+> There will be a search function in the app for the learning topic subpages and also a recommendation system that displays similar learning topics.
+
+
 
 
 
