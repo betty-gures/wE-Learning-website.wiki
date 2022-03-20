@@ -38,6 +38,15 @@
 * **What are the main differences between the public and private learning topic groups/ learning subpages?**
 > ?
 
+* **Will there be an approval mechanism for people who want to join?**
+> ?
+
+* **Who will approve the applications?**
+> ?
+
+* **What will be the criteria for approval?**
+> A short bio, a list of the potential services that person can offer, recommendations from existing members, a description of the motivation of that person will be asked and evaluated.
+
 
 
 
