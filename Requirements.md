@@ -62,6 +62,18 @@
 **19. How can users find available learning topics?** 
 > There will be a search function in the app for the learning topic subpages and also a recommendation system that displays similar learning topics.
 
+**20. How can users create learning topics? Is there an approval process** 
+> If the topic does not already exist they may create it (What happens with various names of the same topic? Is there a limitation? Will this process be approved by the admin?).
+
+**21. What type of information will be visible to others in the profile of the member?** 
+> * user name
+* current available services offered
+* skills (optional)
+* total hours devoted for each type of service
+* average rating received for each type of service and the average rating for the total amount of services
+* comments received on the previous services provided
+
+
 
 
 
