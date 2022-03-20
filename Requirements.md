@@ -66,12 +66,12 @@
 > If the topic does not already exist they may create it (What happens with various names of the same topic? Is there a limitation? Will this process be approved by the admin?).
 
 **21. What type of information will be visible to others in the profile of the member?** 
-> * user name
-* current available services offered
-* skills (optional)
-* total hours devoted for each type of service
-* average rating received for each type of service and the average rating for the total amount of services
-* comments received on the previous services provided
+>* user name
+>* current available services offered
+>* skills (optional)
+>* total hours devoted for each type of service
+>* average rating received for each type of service and the average rating for the total amount of services
+>* comments received on the previous services provided
 
 
 
