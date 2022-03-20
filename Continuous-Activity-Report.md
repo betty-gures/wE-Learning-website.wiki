@@ -17,5 +17,10 @@
 
 ***
 # Week 3:
-* personalised wiki pages
-* worked on the requirements 
+* caught up with the previous two week's missing assignments- proper research on git and wikidata.
+* created new wiki pages: (about me, research, lecture notes, requirements etc.) and added the relevant information/research into them.
+* personalised the newly created wiki pages, with images and gifs
+* personalised the readme file with relevant information and images-gifs
+* formulated elacitation questions
+* worked on the first draft of the requirements 
+* came up with a name for the application: **"wE-Learning"**
