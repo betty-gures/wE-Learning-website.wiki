@@ -97,7 +97,8 @@ The private pages should be opened by people who have considerable amount of kno
 **26. Does the app have a friendship/following mechanism among profiles?** 
 > Yes?
 
-
+**27. When joining groups, shall the users be given badges according to their level on that topic [new learner, amateur (2 years), expert (6 years)]?** 
+> ?
 
 
 ***
@@ -153,18 +154,11 @@ The private pages should be opened by people who have considerable amount of kno
 |:------------------|:-----|:-------|:-----|
 |Platform will be a web application having frontend and backend. ||||
 |System should be capable of giving service for millions of users. As prototype, capacity for fewer is ok.||||
-|The community consists of members, their services, and events. Mutually providing and taking services, members maintain their existence in the community.||||
-|The currency of the community is hour. Members begin their journey in the community with an initial amount of this currency. During their journey in the community, they spend their hours when they take service and they earn hours when they provide a service.||||
-|Community system shall compensate the half amount of the service cost for members who attend a newcomer's first two services.||||
-|A new member shall initially have 5 hours to take services (could be parametric, and be updated by admin as needed)||||
-|User can be only at one event at the same time (no double-booking)||||
-|Users shall only be able to offer services, whenever their credits had been reseted by the admin.||||
-|Users shall not be able to request for joining an offered service in case they do not have enough credit.||||
-|Credit limit is max 15 hours, so credits can be between 0 to 15.||||
-|Users shall be able to only offer up to 10 services before they join other peoples’services. (could be parametric)||||
+|The community consists of members, learning subpages, and posted materials on the learning subpages. Creating new subpages for various topics of learning and posting relevant information on these subpages members maintain their existence in the community.||||
+
 |||||
-|**Service Creation (offering and event) and Amendments**| **Right** | **Wrong** | **Needs Edit** |
-|Users can offer services to other signed community members by creating offerings in system.||||
+|**Learning Subpage Creation and Posting Material on these pages**| **Right** | **Wrong** | **Needs Edit** |
+|Users can create new learning subpages.||||
 |Users can create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each event should be seperate events.||||
 |Services categories' shall be created by the service category entries of members.||||
 |- Services shall have a title.||||
