@@ -15,9 +15,9 @@ During this lecture, the project content details have been announced for the fir
 
 * The learning spaces  can be connected among each other if the topics are similar
 
-* Users shall be able to search for topics and find the learning pages of that topic
+* Users shall be able to **search ** for topics and find the learning pages of that topic
 
-* Users can identify resources, introduce resources, communicate about them
+* Users can identify **resources** , introduce resources, communicate about them
 
 * Users should be able to track personal progress
 
@@ -29,7 +29,7 @@ During this lecture, the project content details have been announced for the fir
 
 * a happy learning space for people who love to learn to find like- minded people
 
-* learning pages can be moderated or not (public and private pages)
+* learning pages can be **moderated or not** (public and private pages)
 
 * all visitors can join and add resources to public pages
 
@@ -49,10 +49,10 @@ During this lecture, the project content details have been announced for the fir
 
 * members of the learning pages are offered different tools and they can share videos, animations, texts, documents, images etc.
 
-* there must be a ranking system
+* there must be a **ranking system**
 
-* users must be able to express their impression related to a source- voting or ranking system required
+* users must be able to express their impression related to a source- **voting or ranking system** required
 
-* note taking styles of different types of users must be considered
+* **note taking** styles of different types of users must be considered
 
  
