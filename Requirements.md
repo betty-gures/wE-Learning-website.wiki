@@ -4,14 +4,43 @@
 
 ## V1. Elicitation Questions
 
-* **On which platform will the application run (is it a mobile/web application)?**
-***
 * **What's the problem or need that this application will address? Could you please describe the purpose of this application?**
 
 > This is an app that brings together the people who **love to learn**. Using this app they will be able to learn new topics or contribute to the topics they already have knowledge about so that others can benefit as well. This application will provide an environment for learning together, therefore this is not a personal journey but a shared experience.
 
 * **What kind of subjects can people learn about on this platform?**
 > There are no restrictions. The subjects can vary from algebra to baking a bread.
+
+* **Who are the stakeholders in this project?**
+> wE-Learning members, people who want to learn together.
+
+* **On which platform will the application run (is it a mobile/web application)?**
+> Web/mobile?
+
+* **How many people are expected to use this application?**
+> ?
+
+* **How will the learning progress of the users be tracked/measured ?**
+> ?
+
+* **How will the application deal with the different learning styles of the users ?**
+> ?
+
+* **How will the application deal with the different learning styles of the users ?**
+> ?
+
+* **Who can join the system?**
+> People who are over 18 and who can offer help based on skilled or unskilled work can join the system.
+
+* **Will there be an approval mechanism for people who want to join the learning topic groups/ learning subpages?**
+> This is to be decided by the creator/owner of the learning topic. They might choose to have a public or private group/subpage.
+
+* **What are the main differences between the public and private learning topic groups/ learning subpages?**
+> ?
+
+
+
+
 
 
 
