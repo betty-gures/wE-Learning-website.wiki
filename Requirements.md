@@ -199,5 +199,10 @@ The private pages should be opened by people who have considerable amount of kno
 |**Activity Stream**| **Right** | **Wrong** | **Needs Edit** |
 |Activity stream will display the recent activity of the users that we follow.||||
 |Activity stream will display the recently opened learning pages.||||
-
+|||||
+|**Public and Private Learning Pages**| **Right** | **Wrong** | **Needs Edit** |
+|Learning pages can be moderated or not depending if they arepublic or private pages.||||
+|All members can join and add resources to public pages.||||
+|Creator of space/ moderator will determine if the pages are public or private.||||
+|Learning pages can be switched from public to private and vice-versa.||||
 
