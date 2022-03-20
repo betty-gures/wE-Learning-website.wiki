@@ -157,6 +157,7 @@ The private pages should be opened by people who have considerable amount of kno
 |The community consists of members, learning subpages, and posted materials on the learning subpages. Creating new subpages for various topics of learning and posting relevant information on these subpages members maintain their existence in the community.||||
 
 |||||
+
 |**Learning Subpage Creation and Posting Material on these pages**| **Right** | **Wrong** | **Needs Edit** |
 |Users can create new learning subpages.||||
 |Users can create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each event should be seperate events.||||
