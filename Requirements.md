@@ -158,67 +158,26 @@ The private pages should be opened by people who have considerable amount of kno
 |||||
 |**Learning Subpage Creation and Posting Material on these pages**| **Right** | **Wrong** | **Needs Edit** |
 |Users can create new learning subpages.||||
-|Users can create recursive events for fixed times (i.e. for next 3 Sundays at 2:00 pm), each event should be seperate events.||||
-|Services categories' shall be created by the service category entries of members.||||
-|- Services shall have a title.||||
-|- Services shall have a location.||||
-|- Services shall have a description.||||
-|- Services shall have duration.||||
-|- Duration of services shall be based on hours.||||
-|- Services shall have content.||||
-|- Services shall have a participation limit.||||
-|Users will be able to edit their services||||
-|Users will be able to delete their services||||
-|Users shall be able to customize deadline for cancelation on their offered services.||||
-|Users shall lose credits for canceling the offered or taken service on a due date.||||
-|Service offerer shall be able to set a deadline for requesting to join her/his offered activity.||||
-|When a service is canceled by its owner, credits paid by the participant members shall be refunded to them.||||
-|When a service is canceled by its owner, credits paid for the service to the owner shall be subtracted with the credit of service.||||
-|Cancelled services shall be able to be seen on the timeline with the status canceled.||||
-|Users can create social events as a non-credit activity.||||
-|- Events shall have a location.||||
-|- Events shall have a title.||||
-|- Events shall have a description.||||
-|- Events shall have a start date.||||
-|- Events shall have an end date.||||
-|- Events shall have a weekly/monthly/yearly/one-time repetition term.||||
-|- Events shall have participants.||||
-|- Events shall have an optional participant limit.||||
-|In order to dicipline participation for these non-credit activities, a deposit amount is deducted from your account when you apply the event, and it’s returned back after participation of event. Amount of this refundable credit shall be decided by organiser||||
-|Users shall not get any punishments for not showing up to the events.||||
-|||||
-|Events shall have a rate.||||
-|Users shall be able to create events with time, location, duration and optionally number of people allowed.||||
-|Services shall have a rate.||||
-|Users shall be able to offer services together.||||
-|Users can create an offering as a group-event, however, user doesn't get total time credits of all participants.||||
-|Events shall have privacy options with options public/private.||||
-|Events shall have an optional participant picking option.||||
+|Users can post material on learning subpages.||||
+|Posted material can be of any kind:videos, animations, texts, documents, images etc.||||
+|Users will be able to edit their posts||||
+|Users will be able to delete their posts||||
+|Users can be removed from system if they get flagged 10 times for misinformation.||||
 |||||
 |**Search**|  **Right** | **Wrong** | **Needs Edit** |
-|Users can search and find services at platform by a keyword, the result shall consist of services, events, members related to the keyword.||||
+|Users can search and find learning topics by a keyword, the result shall consist of relevant subpages, expert members on topics related to the keyword.||||
 |The search function shall not work case sensitive.||||
-|Users can filter the search result by providing filter areas like credits date etc.||||
-|Users shall filter search results with type.||||
-|Platform offers services according to availability of time credits after user searches events in system.||||
-|Users shall be able to do add the services they need, to the platform in case no one is offering it, this way other users can get triggered and offer these services.||||
-|Services searched but not found by members shall be displayed on a board to whole members.||||
+|Users can filter the search result by providing filter areas like language of the information, date of creation of subpages(might want to see the recent ones).||||
 |||||
 |**Profile Management and Friendship**| **Right** | **Wrong** | **Needs Edit** |
 |Members shall be able to follow each other.||||
 |Members shall be able to see their following and follower members.||||
-|Members shall have a page, on which their services are represented.||||
-|Members shall be able to see upcoming and past events.||||
-|Members shall be able to see attendees of upcoming and past events.||||
-|Members shall be able to see the services offered by their following friends.||||
-|Members shall be able to see the activities and events, taken by their following friends.||||
-|Members shall be able to see the activities that might be interesting to them based on their profiles.||||
-|Members shall have an option for not sharing their joint activities with others.||||
-|Members shall be able to see services offered by new comers.||||
+|Members shall have a page, on which their contribution and membership to learning subpages can be found.||||
+|Members shall be able to see the contributions of their following friends.||||
+|Members shall be able to see the subpages that might be interesting to them based on their profiles.||||
 |Members shall be able to send messages to each other via the application.||||
 |Members shall be able to send emails to each other via the application.||||
-|Members shall be able to see each person’s and each activity’s reviews and rates.||||
-|Users shall be able to exchange contact information after agreeing on a service.||||
+|Members shall be able to see each post's reviews and rates.||||
 |||||
 |**Notification**|  **Right** | **Wrong** | **Needs Edit** |
 |System should notifications when any transaction happens about user related features||||
