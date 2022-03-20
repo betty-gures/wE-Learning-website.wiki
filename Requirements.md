@@ -30,22 +30,25 @@
 > ?
 
 **9. Who can join the system?**
-> People who are over 18 and who can offer help based on skilled or unskilled work can join the system.
+> People who are over 18? 
 
 **10. Will there be an approval mechanism for people who want to join the learning topic groups/ learning subpages?**
 > This is to be decided by the creator/owner of the learning topic. They might choose to have a public or private group/subpage.
 
 **11. What are the main differences between the public and private learning topic groups/ learning subpages?**
-> ?
+> The public learning subpages are editable by all members of the application. The private ones require an approval mechanism.
 
-**12. Will there be an approval mechanism for people who want to join?**
-> ?
+**12. A. Will there be an approval mechanism for people who want to become a member? B. Will there be an approval mechanism for people who want to join the learning subpages?**
+> A.?? B.Yes, for private subpages only?
 
-**13. Who will approve the applications?**
-> ?
+**13. A. Who will approve the applications for people who want to become a member? B. Who will approve the applications for members who want to join the private subpages?**
+> A. Admins will be responsible for this. B. The subpage creator/owner? 
 
 **14. What will be the criteria for approval?**
 > A short bio, a list of the potential services that person can offer, recommendations from existing members, a description of the motivation of that person will be asked and evaluated.
+
+**14. Can the subpage creator/owner turn other members into owners as well?** 
+> yes
 
 
 
