@@ -5,6 +5,7 @@
 ## V1. Elicitation Questions
 
 * **On which platform will the application run (is it a mobile/web application)?**
+***
 * **What's the problem or need that this application will address? Could you please describe the purpose of this application?**
 This is an app that brings together the people who **love to learn**. Using this app they will be able to learn new topics or contribute to the topics they already have knowledge about so that others can benefit as well. This application will provide an environment for learning together, therefore this is not a personal journey but a shared experience
 ***
