@@ -26,7 +26,7 @@
 **7. How will the application deal with the different learning styles of the users ?**
 > ?
 
-**8. How will the application deal with the different learning styles of the users ?**
+**8. Will the application provide an online experience only- or will there be sessions of coming together physically and learning (seminars etc.)?**
 > ?
 
 **9. Who can join the system?**
