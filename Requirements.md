@@ -127,7 +127,7 @@ The private pages should be opened by people who have considerable amount of kno
 |     - Location||||
 |Picture is an optional field.||||
 |Members shall receive a verification email after registration.||||
-|System shall not have any approval pending process which means everyone can join the community.||||
+|System shall have an approval pending process which means everyone can join the community after the profile is approved by the admin.||||
 |Members shall be able to log in by email and password.||||
 |Platform users are equal and from an idealistic community of people who love to learn, so there should not be any commercial uses.||||
 |General morality rules are applied in system: no offensive arguments, no porn, no illegal service, no unethical behavior||||
@@ -139,17 +139,14 @@ The private pages should be opened by people who have considerable amount of kno
 |**Requirements** |  **Right** | **Wrong** | **Needs Edit** |
 |:------------------|:-----|:-------|:-----|
 |A group of moderators will be assigned as admin at first.||||
-|Administrator user shall view and modify information for all registered users, all offers and events created by users, view activities of other users.||||
-|Admin, as a superuser, shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.||||
-|Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.||||
-|Admin shall be able to reset the users’s credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.||||
-|Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered or taken activity.||||
+|Administrator user shall view and modify information for all registered users, all posted material on learning subpages created by users, view activities of other users.||||
+|Admin, as a superuser, shall get a notification, in order to decide on removing any posted material on learning subpages, if certain amount of people have flagged it as misinformation.||||
+|Admin shall remove a user from the community, in case of illegal activity repeated by her/him.||||
 |Admins shall be able to manually add a user in case there is a problem with her/his account.||||
 |Admins shall be able to manually remove a user.||||
 |Admins shall be able to solve the software related problems.||||
-|Admins shall be able to see all the conflicts as well as private details of each user.||||
-|According to conflict resolution, users lose credits, or get bad reputation. A mechanism to report and admin is required.||||
-|As 2nd version, delegation to some users is possible according to good-will.||||
+|Admins shall be able to see all the private details of each user.||||
+|A mechanism to report unwanted behaviour of users, misinformation and admin is required.||||
 
 ## Features of System:
 |**Platform Principles** |  **Right** | **Wrong** | **Needs Edit** |
