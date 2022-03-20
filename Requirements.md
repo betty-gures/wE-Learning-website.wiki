@@ -2,6 +2,10 @@
 
 <img src="https://user-images.githubusercontent.com/60520606/159137673-55d879f8-dcbf-4482-bc45-2aabd95f929b.gif" width="100" height="100">
 
+## V1. Elicitation Questions
+
+***
+
 
 ## V1. First draft of requirements:
 
@@ -167,6 +171,4 @@
 |Platform should have a timeline for users, so users can be updated on recent events, interested topics, and “New Comers” joining to system.||||
 |Cancelled events shall be able to be seen on the timeline with the status canceled.||||
 
-## V1. Elicitation Questions
 
-***
