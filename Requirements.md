@@ -180,40 +180,24 @@ The private pages should be opened by people who have considerable amount of kno
 |Members shall be able to see each post's reviews and rates.||||
 |||||
 |**Notification**|  **Right** | **Wrong** | **Needs Edit** |
-|System should notifications when any transaction happens about user related features||||
-|Participant members of the event shall be notified when the event owner cancels the event.||||
-|Members shall be notified of the upcoming events they participate in.||||
-|Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.||||
+|System should send notifications when any new post appear on the subpages that the user is a member of||||
+|Members shall be notified when their posts get reactions.||||
+|Members shall be notified when they have new friendship requests.||||
+|Members shall be notified when they are accepted/rejected to join private subpages.||||
 |||||
-|**Request and Assignment**|  **Right** | **Wrong** | **Needs Edit** |
-|Users should apply for services. They can apply multiple times, however their application is limited according to their credits.||||
-|When users apply, their credit is blocked for the amount required for offering.||||
-|There is an approval process for offering users. He/she checks applications and decide on user to get service.||||
-|Users can decline its service attendees||||
-|If user is not selected for offering, his/her blocked credit is returned back to user.||||
-|Appointments can be cancelled affecting reputation point.||||
-|Users can list their service attendees||||
+|**Note Taking**|  **Right** | **Wrong** | **Needs Edit** |
+|Users should be able to take personal notes.||||
+|The note taking system must be flexible to allow people with different learning styles to benefit from it.||||
 |||||
-|**Handshaking**|  **Right** | **Wrong** | **Needs Edit** |
-|After service occurs, users evaluate each other by rating and give comments on below affecting reputation points.||||
-|- punctuality of participation: ontime / late / cancel||||
-|- content||||
-|- personal views||||
-|Members shall be able to vote for an event between scores 1 and 5.||||
-|Reputation point of members shall be the average rate of all services and events a member owns.||||
-|Service offerer shall be able to receive the promised credits only after the activity, when she/he claims that service had been successfully offered on the promised conditions and service taker approves that service had been successfully received.||||
-|Reputation scoring is based on whether service is taken/given. If a user doesn't follow a scheduled appointment, or cancel last minute, reputation score is decreased.||||
+|**Ranking system**|  **Right** | **Wrong** | **Needs Edit** |
+|After an informative post is published on learning subpages, other users can vote the post (like or dislike).||||
+|Users can comment on existing posts||||
+|Users can flag misinformation||||
+|The posts with most likes will go up||||
+|Owners of the subpage may pin up important documents.||||
 |||||
-|Members shall be able to vote for events they attended.||||
-|Members shall be able to vote for services they attended.||||
-|Members shall be able to comment for services they receive.||||
-|Voting for services members receive shall be optional.||||
-|Voting for events members attend shall be optional.||||
-|Commenting on services members receive shall be optional.||||
-|Commenting on events members attend shall be optional.||||
-|||||
-|**Timeline Management**| **Right** | **Wrong** | **Needs Edit** |
-|Platform should have a timeline for users, so users can be updated on recent events, interested topics, and “New Comers” joining to system.||||
-|Cancelled events shall be able to be seen on the timeline with the status canceled.||||
+|**Activity Stream**| **Right** | **Wrong** | **Needs Edit** |
+|Activity stream will display the recent activity of the users that we follow.||||
+|Activity stream will display the recently opened learning pages.||||
 
 
