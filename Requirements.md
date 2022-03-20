@@ -4,6 +4,8 @@
 
 ## V1. Elicitation Questions
 
+* On which platform will the application run (is it a mobile/web application)?
+* 
 ***
 
 
