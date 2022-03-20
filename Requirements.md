@@ -95,7 +95,7 @@ The private pages should be opened by people who have considerable amount of kno
 
 
 **26. Does the app have a friendship/following mechanism among profiles?** 
->* Yes?
+> Yes?
 
 
 
