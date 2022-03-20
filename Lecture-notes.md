@@ -15,7 +15,7 @@ During this lecture, the project content details have been announced for the fir
 
 * The learning spaces  can be connected among each other if the topics are similar
 
-* Users shall be able to **search ** for topics and find the learning pages of that topic
+* Users shall be able to **search** for topics and find the learning pages of that topic
 
 * Users can identify **resources** , introduce resources, communicate about them
 
