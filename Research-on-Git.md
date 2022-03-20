@@ -19,13 +19,13 @@ Version control is used to keep track of changes and retrieve them later. People
 
 ## Introduction to Github 
 
-* To create a new repository, you can click on the New button in the repositories page.
-* After giving a name, you can make it public or private.
-* Adding a readme file allows you to share some information about the project. Adding a gitignore file on the other side allows you to not share unnecessary files. You can select the template for the gitignore file according to your development language.
-* After some changes, you can commit your files.
-* You can create folders and new files in your repository. It is your space to edit how you want to do.
-* To get the repository folder to your local, you can use clone option.
-* You can use the commands on the terminal to control over the repository.
+* On the repositories page, select the New button to establish a new repository.
+* You may make a name public or private once you've given it.
+* You can provide some project information by including a readme file. On the other hand, adding a gitignore file prevents you from sharing superfluous files. Depending on your development language, you can choose a template for the gitignore file.
+* You can commit your files after making certain modifications.
+* In your repository, you may make new folders and files. It's your area to alter as you choose.
+* You may utilize the clone option to copy the repository folder to your own machine.
+* The commands on the terminal can be used to control the repository.
 
 ## Useful Git commands
 
