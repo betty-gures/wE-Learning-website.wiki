@@ -67,12 +67,31 @@
 
 **21. What type of information will be visible to others in the profile of the member?** 
 >* user name
->* current available services offered
->* skills (optional)
->* total hours devoted for each type of service
->* average rating received for each type of service and the average rating for the total amount of services
->* comments received on the previous services provided
+>* interested topics of interest
+>* areas of expertise
+>* total hours devoted on the application
+>* total amount of votes(likes) received on the published learning materials/contents
+>* recent activity
 
+**22. What will be the contents of the "my profile" section?** 
+>* account information
+>* votes(likes) accumulated
+>* comments written and received
+
+**23. How will the misinformation be prevented? How will the process of adding learning materials be verified?** 
+>The materials on the public subpages will not be verified but as there is a voting system and ability to comment, other users might downvote and comment.
+There might be a flagging system and if there is a wrong information other users might report this with the flags. Admins can remove misinformation contents.
+The private pages should be opened by people who have considerable amount of knowledge about that topic; as the owner of the page they can remove misinformation contents.
+
+**24. What will happen in case of misconduct, abuse, or disagreement?** 
+> There will be a complain button to pass the issue to people who will make an investigation and will give a final decision.
+
+**25. What will be the sections in the app that users can navigate?** 
+>* How it works
+>* FAQ
+>* Learning subpages (search, recommended lists, newly added...)
+>* Join
+>* MyProfile
 
 
 
