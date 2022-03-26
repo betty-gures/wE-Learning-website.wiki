@@ -64,9 +64,10 @@ Eddex, Coursera, Udemy, Reddit, Khan Academy, Blackboard, LinkedIn learn, Skills
 * Why do some people like to share knowledge in public mediums (Twitter, Reddit, Youtube etc.)
 
 * Possible motivations: 
-1. Portfolio,
-2. Demonstrating good skills of expressing themselves, 
-3. Like to share information, 
-4. Gaining reputation, 
-5. Finding **like-minded people** who share the same passions.
+
+1. 1. Portfolio,
+1. 2. Demonstrating good skills of expressing themselves, 
+1. 3. Like to share information, 
+1. 4. Gaining reputation, 
+1. 5. Finding **like-minded people** who share the same passions.
  
