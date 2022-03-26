@@ -113,4 +113,4 @@ During this lecture, the project content details have been announced for the fir
 * There are no limitations in the creation of the learning environments 
 * There can be learning environments of the same topic and the user will choose which one to join 
 * **Next week we have to provide mock-ups and provide conceptual scenarios** 
-* **We have to think of realistic characters and profiles and their experienced in the website** 
+* **We have to think of realistic characters and profiles and their experienceS in the website** 
