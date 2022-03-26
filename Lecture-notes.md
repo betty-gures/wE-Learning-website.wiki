@@ -55,4 +55,8 @@ During this lecture, the project content details have been announced for the fir
 
 * **note taking** styles of different types of users must be considered
 
+### Lecture notes of 22.03.2022
+
+* Other existing educational applications that can be helpful in the creation of the project:
+
  
