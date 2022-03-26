@@ -59,11 +59,11 @@ During this lecture, the project content details have been announced for the fir
 
 * Other existing educational applications that can be helpful in the creation of the project:
 
-Eddex, Coursera, Udemy, Reddit, Khan Academy, Blackboard, LinkedIn learn, Skillshare, Masterclass, Moodle, Quora, Udacity, Unity Learn, Google Classroom, Mural, Sap learning academy.
+> Eddex, Coursera, Udemy, Reddit, Khan Academy, Blackboard, LinkedIn learn, Skillshare, Masterclass, Moodle, Quora, Udacity, Unity Learn, Google Classroom, Mural, Sap learning academy.
 
 * Why do some people like to share knowledge in public mediums (Twitter, Reddit, Youtube etc.)
 
-* Possible motivations: 
+**Possible motivations:**
 
 1. Portfolio,
 1. Demonstrating good skills of expressing themselves, 
