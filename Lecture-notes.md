@@ -75,4 +75,5 @@ During this lecture, the project content details have been announced for the fir
 * The co-learning application should be: motivating people to learn together, become comrades
 * Core of the application: curious people that come together effectively
 * Everyone should learn at their own pace
-* Bio-ethn
+* Everyone has their own roadmap
+* The roadmaps are as flexible as possible: except the topics that need to be learned consecutively, the user may choose what to learn next
