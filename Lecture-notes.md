@@ -74,3 +74,5 @@ During this lecture, the project content details have been announced for the fir
 * Target users are those who display: thrill from learning, love to share knowledge
 * The co-learning application should be: motivating people to learn together, become comrades
 * Core of the application: curious people that come together effectively
+* Everyone should learn at their own pace
+* Bio-ethn
