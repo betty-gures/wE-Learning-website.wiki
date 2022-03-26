@@ -65,9 +65,9 @@ Eddex, Coursera, Udemy, Reddit, Khan Academy, Blackboard, LinkedIn learn, Skills
 
 * Possible motivations: 
 
-1. 1. Portfolio,
-1. 2. Demonstrating good skills of expressing themselves, 
-1. 3. Like to share information, 
-1. 4. Gaining reputation, 
-1. 5. Finding **like-minded people** who share the same passions.
+1. Portfolio,
+1. Demonstrating good skills of expressing themselves, 
+1. Like to share information, 
+1. Gaining reputation, 
+1. Finding **like-minded people** who share the same passions.
  
