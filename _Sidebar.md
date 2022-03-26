@@ -34,6 +34,8 @@
 **Lecture notes**
 
 * [15/03/22](https://github.com/betty-gures/SWE573-Spring22/wiki/Lecture-notes)
+* [22/03/22](https://github.com/betty-gures/SWE573-Spring22/wiki/Lecture-notes#lecture-notes-of-22032022)
+
 
 
 ***
