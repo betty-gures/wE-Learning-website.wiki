@@ -45,7 +45,7 @@ During this lecture, the project content details have been announced for the fir
 
 * how do people learn? learning styles, fast forward or slow; video resources or written etc.
 
-* other learning websites/apps to be analysed: coursera, khan academy, udemy, skillshare; which features can be used for the project?
+* other learning websites/apps to be analyzed: Coursera, khan academy, udemy, skillshare; which features can be used for the project?
 
 * members of the learning pages are offered different tools and they can share videos, animations, texts, documents, images etc.
 
@@ -53,7 +53,7 @@ During this lecture, the project content details have been announced for the fir
 
 * users must be able to express their impression related to a source- **voting or ranking system** required
 
-* **note taking** styles of different types of users must be considered
+* **note-taking** styles of different types of users must be considered
 
 ### Lecture notes of 22.03.2022
 
@@ -61,7 +61,7 @@ During this lecture, the project content details have been announced for the fir
 
 > Eddex, Coursera, Udemy, Reddit, Khan Academy, Blackboard, LinkedIn learn, Skillshare, Masterclass, Moodle, Quora, Udacity, Unity Learn, Google Classroom, Mural, Sap learning academy.
 
-* Why do some people like to share knowledge in public mediums (Twitter, Reddit, Youtube etc.)
+* Why do some people like to share knowledge in public mediums? (Twitter, Reddit, Youtube etc.)
 
 **Possible motivations:**
 
@@ -70,4 +70,7 @@ During this lecture, the project content details have been announced for the fir
 1. Like to share information, 
 1. Gaining reputation, 
 1. Finding **like-minded people** who share the same passions.
- 
+
+* Target users are those who display: thrill from learning, love to share knowledge
+* The co-learning application should be: motivating people to learn together, become comrades
+* Core of the application: curious people that come together effectively
