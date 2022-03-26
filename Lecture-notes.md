@@ -81,7 +81,8 @@ During this lecture, the project content details have been announced for the fir
 
 * Everyone has their own roadmap
 
-* The roadmaps are as flexible as possible: except the topics that need to be learned consecutively, the user may choose what to learn next
+* The roadmaps are as flexible as possible: except the topics that need to be learned consecutively, the user may choose what to learn next, suggested prerequisite 
+
 
 * Learning environments will be online, but people can plan to go out together if they want to (not part of application scope, but gives the possibility)
 
@@ -101,16 +102,15 @@ During this lecture, the project content details have been announced for the fir
 
 * Brainstorming whiteboard study together 
 
-* Suggested prerequisite 
-* Search browse tagged semantic searching 
+* Searching:tags, semantic searching 
 * Web application 
 * Users are older than 18 
-* The badging system should be limited 
+* The badging system should be limited (only x amount of badges can be given in one day)
 * The progress of learning will be measured with quizzes 
 * The quizzes will let you know the answer anyways even if you fail it 
 * The punishments should not be too harsh you should be able to ignore mute and block users 
 * The badges can be like: Super newbie, social glue, community Builder, patient, good resource finder, good listener, good explainer 
 * There are no limitations in the creation of the learning environments 
 * There can be learning environments of the same topic and the user will choose which one to join 
-* Next week we have to provide mock-ups and provide conceptual scenarios 
-* We have to think of realistic characters and profiles and their experienced in the website 
+* **Next week we have to provide mock-ups and provide conceptual scenarios** 
+* **We have to think of realistic characters and profiles and their experienced in the website** 
