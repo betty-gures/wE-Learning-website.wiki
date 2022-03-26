@@ -82,3 +82,35 @@ During this lecture, the project content details have been announced for the fir
 * Everyone has their own roadmap
 
 * The roadmaps are as flexible as possible: except the topics that need to be learned consecutively, the user may choose what to learn next
+
+* Learning environments will be online, but people can plan to go out together if they want to (not part of application scope, but gives the possibility)
+
+* Users should be able to schedule synchronized learning meetings, that may repeat weekly
+
+* The users should be collaboratively editing the learning environments
+
+* For example, there are enough people who create content on Wikipedia; Most people are freeloaders 
+
+* The application to be build should also be accessible for freeloaders.
+
+* Reward and punishment system is required, however the app should not be too punishing 
+
+* Admin can clean out, remove users and content 
+
+* Inappropriate users can be reported 
+
+* Brainstorming whiteboard study together 
+
+* Suggested prerequisite 
+* Search browse tagged semantic searching 
+* Web application 
+* Users are older than 18 
+* The badging system should be limited 
+* The progress of learning will be measured with quizzes 
+* The quizzes will let you know the answer anyways even if you fail it 
+* The punishments should not be too harsh you should be able to ignore mute and block users 
+* The badges can be like: Super newbie, social glue, community Builder, patient, good resource finder, good listener, good explainer 
+* There are no limitations in the creation of the learning environments 
+* There can be learning environments of the same topic and the user will choose which one to join 
+* Next week we have to provide mock-ups and provide conceptual scenarios 
+* We have to think of realistic characters and profiles and their experienced in the website 
