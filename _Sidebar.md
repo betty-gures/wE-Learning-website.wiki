@@ -53,6 +53,10 @@
 
 ![image](https://user-images.githubusercontent.com/60520606/159118566-a6c16f8f-be7c-4d58-8ffb-563a29bd2908.png)
 
+**Conceptual Mockups**
+
+* [Use-Case Model](https://github.com/betty-gures/SWE573-Spring22/wiki)
+
 
 **Diagrams**
 
@@ -72,8 +76,4 @@
 
  ![image](https://user-images.githubusercontent.com/60520606/159118664-c06820d2-7d54-4c62-8f3a-250565033545.png)
 
-
-**Use-Case Model**
-
-* [Use-Case Model](https://github.com/betty-gures/SWE573-Spring22/wiki)
 
