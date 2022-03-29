@@ -107,6 +107,8 @@ Learning Environment Creation Form
 
 * She is used to being followed and having fans, but she wants to see how many people would actually learn from her, therefore she is exited for this new experience. She wants to include newcomers with no experience before, therefore creates a roadmap that starts with the very basics of sewing. 
 
-* On "Creative Sewing", she addes channels like 
+* The roadmap comes with certain milestones, and Micarah designes a quiz for each of these milestones. The quiz system can be a multiple choice question, or might require a submission. As sewing is a practical knowhow, micarah mostly prepares submission kind of quizzes.
+
+* The submission phase takes place  
 
 # **Persona 2_Scenario 2 (Track progress of members)**
