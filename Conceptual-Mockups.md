@@ -1,4 +1,4 @@
-# **Scenario 1**
+# **Scenario 1(First encounter)**
 
 * Doğan is a passionate young academician. Originally, he is from Turkey, and has a very successful background. He has graduated from İst. Erkek Lisesi as the best student after which he has shown great success in University entry exams. He graduated from Boğaziçi Universty EE department and recently started pursuing his masters at MIT, on a full scholarship. 
 * Besides all the fancy titles and incredible success stories, Doğan is a person who really enjoys learning and spending his time in the library. Professionally, he is particularly interested in 3d printing. As a hobby, he enjoys to watch movies and speculate of the psychological meanings behind it (additionally, he is a Potterhead). He likes to read about movie criticism, modern psychology and related literature like J. Campbell, Jung and Freud. 
@@ -6,9 +6,9 @@
 
 * As a newbie abroad, he is searching for a platform on the web where he can find like-minded fellows. He would like to befriend such people both in person and online.
 
-* After reading the informative material about how the system works on the website, she likes the idea and decides to give it a try.
+* He comes across to the wE-Learning platform, and after reading the informative material about how the system works on the landing page, he feels interested and wants to learn more, therefore continues as a guest.
 
-* She goes to the `Join Us` section.
+* He goes to the home page, that includes a search bar and types Movie Criticism. As results he finds learning environments
 
 * She provides the necessary information and creates an account. 
 
