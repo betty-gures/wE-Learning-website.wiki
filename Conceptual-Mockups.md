@@ -18,25 +18,30 @@
 ***
 # **Scenario 2 (Login)**
 
-* Doğan is ready to provide the necessary information and create an account; He clicks on  
+* Doğan is ready to provide the necessary information and create an account; He returns to the home page and than clicks on sign-up. 
 
-* As the final step, she checks `Agree` on terms and conditions.
+* Doğan signs up by entering the following information: 
+    * Name 
+    * Surname
+    * Email
+    * Password
+    * Password Confirmation
 
-* She immediately receives an email message confirming that "She has become a member and now she can exchange services with other members."
+* As the final step, he checks `Agree` on terms and conditions.
 
-* She goes to the `Members` section.
+* He immediately receives an email message confirming that "He has become a member and now he can join learning environments and connect with other members."
 
-* She logs in with her username and password.
+* He goes to the `Login` section.
 
-* After the login a new menu is opened with the following tags. 
+* He logs in with his username and password.
+
+* After the login, a new sidebar menu is opened with the following tags. 
     * `My Profile` 
-    * `Join a Community` 
-    * `Offer a Service` 
-    * `Post a Need` 
-    * `Create an Event` 
-    * `Create a Community`
+    * `Join Learning Environments` 
+    * `Follow other wE-Learners`  
+    * `Create new Learning Environments`
 
-* When she checks `My Profile` section, she sees that her account has been credited with 2 time hours as a welcome bonus.
+* When he clicks on `My Profile` section, he sees that his account is empty .
 
 * Then she clicks on Create an Offer and a page with the relevant fields is opened.
 
@@ -47,7 +52,7 @@
 |Title (Optional)|Everybody can practice Yoga!|
 |Body|I'm a certified yoga teacher with more than 500 hours of training. Would you like to take private yoga lessons?|
 |Choose Service Category (Drop-down list)|Lesson|
-Login Form
+Profile Page Form
 
 * Then she realizes that she has more time for the yoga lessons and can extend the duration to 2 hours.
 
