@@ -1,4 +1,4 @@
-# **Persona 1: Doğan Doğa**
+# **Persona 1: Doğan Doğa, 22**
 
 * Doğan is a passionate young academician. Originally, he is from Turkey, and has a very successful background. He has graduated from İst. Erkek Lisesi as the best student after which he has shown great success in University entry exams. He graduated from Boğaziçi Universty EE department and recently started pursuing his masters at MIT, on a full scholarship. 
 * Besides all the fancy titles and incredible success stories, Doğan is a person who really enjoys learning and spending his time in the library. Professionally, he is particularly interested in 3d printing. As a hobby, he enjoys to watch movies and speculate of the psychological meanings behind it (additionally, he is a Potterhead). He likes to read about movie criticism, modern psychology and related literature like J. Campbell, Jung and Freud. 
@@ -93,4 +93,7 @@ Learning Environment Creation Form
 * Doğan pins up the most useful resources for each channel. For the moment he is the only learning page owner and can create channels. As the community starts to grow and other people with experience join the learning environment, he may choose other responsible and knowledgeable members to become co-owners.
 
 ***
+# **Persona 2: Micarah Tewers, 26**
+
+*Micarah is a costume sewer, creator and fashion designer with a DIY style who likes to create everything from prom dresses to historical costumes to fairy tale outfits. 
 
