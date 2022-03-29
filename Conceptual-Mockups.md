@@ -88,7 +88,9 @@ Learning Environment Creation Form
 
 * Later that day, the new learning page is joined by its first members. Doğa chats with them through DM's and they start filling the learning environment with new channels and new, appropriate, good-quality, learning materials(books, videos, images, diagrams, texts) posted on those channels.
 
-* Doğan pins up the most useful resources for each channel
+* The new members that chat with Doğan enjoy the conversation and acknowledge his expertise on the topic. Doğan receives "Master of 3D printing" badge.
+
+* Doğan pins up the most useful resources for each channel. For the moment he is the only learning page owner and can create channels. As the community starts to grow and other people with experience join the learning environment, he may choose other responsible and knowledgeable members to become co-owners.
 
 ***
 
