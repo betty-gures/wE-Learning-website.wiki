@@ -1,6 +1,6 @@
 # **Scenario 1**
 
-* Blaire is a certified yoga teacher. She lives in Istanbul, Kadıköy. She's employed by one of the most popular yoga schools in Istanbul. She's highly passionate about teaching yoga and wants to reach people who can't afford a membership in the yoga school. She does not have any morning yoga classes at weekends and decides to devote her spare time to helping others by giving free yoga lessons.
+* Jasmin is a certified yoga teacher. She lives in Istanbul, Kadıköy. She's employed by one of the most popular yoga schools in Istanbul. She's highly passionate about teaching yoga and wants to reach people who can't afford a membership in the yoga school. She does not have any morning yoga classes at weekends and decides to devote her spare time to helping others by giving free yoga lessons.
 
 * While searching for a platform on the web where she can publish an ad for her free yoga lessons, she comes across a website where people exchange services.
 
