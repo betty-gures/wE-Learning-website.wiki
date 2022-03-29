@@ -113,7 +113,7 @@ Learning Environment Creation Form
 
 # **Persona 2_Scenario 2 (Co-learning)**
 
-* Micarah and other members of the learning environment decide to have weekly online meetings/live webinars. 
+* Micarah and other members of the learning environment decide to have collaborative brain stormings. 
 * These meetings will be like an collaborative practice of sewing techniques.
 * Members will click on `Co-learning` section, which will take them to this page, devoted for the experience of learning together.
 * Members can communicate, by chatting. They can also share images of their progress and ask questions, or ask for critiques.
