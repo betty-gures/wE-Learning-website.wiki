@@ -37,3 +37,30 @@
 |Title (Optional)|Everybody can practice Yoga!|
 |Body|I'm a certified yoga teacher with more than 500 hours of training. Would you like to take private yoga lessons?|
 |Choose Service Category (Drop-down list)|Lesson|
+Login Form
+
+*Then she realizes that she has more time for the yoga lessons and can extend the duration to 2 hours.
+
+*She goes to the My Offers section, chooses her recent offer, and clicks on the Manage button.
+
+*She changes the duration from 1 hour to 2 hours.
+
+*She clicks on the Submit button.
+
+*Two days later, she receives an email saying that there's a request for her offer.
+
+*When she checks the My Offers section, she sees that the status of her offer has changed to "accepted".
+
+*She checks the profile of the person who accepted the offer and sends her a message for confirmation and further details.
+
+*At the agreed time, she goes to her student's house and the lesson lasts for two hours.
+
+*After the lesson, the student logs in to the system, goes to her profile, and in the Services Received section confirms that the service is completed and lasted for two hours.
+
+*Blair logs in to the system and confirms the duration of the service as two hours.
+
+*After her confirmation, the system transfers 2 time credits from the student's account to Blair's account.
+
+*The student likes his lessons very much and rates her service as 5-star in the Services Received section.
+
+*She also writes a comment in the same section as "Blair is a great teacher, blah blah.."
