@@ -98,11 +98,15 @@ Learning Environment Creation Form
 * Micarah is a costume sewer, creator and fashion designer with a DIY style who likes to create everything from prom dresses to historical costumes to fairy tale outfits. She is a YouTuber with a channel of 1.8 million subscribers. She has dressed up as characters from movies like Spider-Man, Pretty Woman, The Princess Bride and Frozen. 
 * She has a community of fans already, but wishes to have a more intimate relationship with people who share the same passions as she does like: Creative writing, Costume Designing, Sewing, Humor, Cosplay, Historically accurate outfits, Video content creation etc. 
 
-* She also wants to teach her skills to people who would like to go on a similar path as she does.
+* She wants to join already existing learning environments related to her topics of interest, but also wants to create a new environments, where she can learn new techniques of sewing but also teach her skills to people who would like to go on a similar path as she does.
+
 
 # **Persona 2_Scenario 1 (Quiz system)**
 
 * Due to the reasons mentioned above, Micarah creates a new learning environment called "Creative Sewing". 
-* She wants to see how many people would actually learn from her.
+
+* She is used to being followed and having fans, but she wants to see how many people would actually learn from her, therefore she is exited for this new experience.
+
+*
 
 # **Persona 2_Scenario 2 (Track progress of members)**
