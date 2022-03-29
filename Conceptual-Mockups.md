@@ -95,5 +95,8 @@ Learning Environment Creation Form
 ***
 # **Persona 2: Micarah Tewers, 26**
 
-*Micarah is a costume sewer, creator and fashion designer with a DIY style who likes to create everything from prom dresses to historical costumes to fairy tale outfits. 
+* Micarah is a costume sewer, creator and fashion designer with a DIY style who likes to create everything from prom dresses to historical costumes to fairy tale outfits. 
 
+# **Persona 2_Scenario 1 (Quiz system)**
+
+# **Persona 2_Scenario 2 (Setup Weekly Online Lessons)**
