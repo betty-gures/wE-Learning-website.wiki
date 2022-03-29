@@ -115,8 +115,9 @@ Learning Environment Creation Form
 
 * Micarah and other members of the learning environment decide to have weekly online meetings/live webinars. 
 * These meetings will be like an in-class practice of sewing techniques.
-* Members will click on `live webinar` 
+* Members will click on `live webinar` section, which will take them to this page, devoted for the experience of learning together.
 * The real time voice, webcam footage, shared screen footage and chat messages can be displayed by the members. Additionally all of these are recorded, and can be reached by the offline learners, after the online session is over.
 * If the Lecturer grants permission, the members can be unmuted (join with microphones) or can open webcams. Otherwise, they will only have access to the chat, and ask their questions in writing. 
+
 Slayt gösterilerinin, belgelerin ve ekran içeriğinin kolay sunumu,
 Tüm derslerin paylaşılması, indirilmesi, kaydedilmesi, daha sonra paylaşılması veya görüntülenmesine olanak tanıma,
