@@ -139,7 +139,7 @@ The private pages should be opened by people who have considerable amount of kno
 ## Administration of Platform:
 |**Requirements** |  **Right** | **Wrong** | **Needs Edit** |
 |:------------------|:-----|:-------|:-----|
-|A group of moderators will be assigned as admin at first.||||
+|A group of moderators will be assigned as admin at first.|x|||
 |Administrator user shall view and modify information for all registered users, all posted material on learning subpages created by users, view activities of other users.||||
 |Admin, as a superuser, shall get a notification, in order to decide on removing any posted material on learning subpages, if certain amount of people have flagged it as misinformation.||||
 |Admin shall remove a user from the community, in case of illegal activity repeated by her/him.||||
