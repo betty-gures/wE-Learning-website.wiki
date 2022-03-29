@@ -24,3 +24,9 @@
 * formulated elacitation questions
 * worked on the first draft of the requirements 
 * came up with a name for the application: **"wE-Learning"**
+
+***
+# Week 4:
+* started by writing the notes taken during lesson on the "lecture notes" wiki page
+* created mockups of hypothetical users, and thought through their experiences
+* documented the mockups in the wiki page 
