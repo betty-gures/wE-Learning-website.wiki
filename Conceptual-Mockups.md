@@ -33,5 +33,5 @@
 * She provides the necessary information as below and clicks on the Submit button.
 
 |**Fields** | **User Input** |
-|:----------|:---------------|
+|:----------|:---------------------------|
 |Title (Optional)|Everybody can practice Yoga!|
