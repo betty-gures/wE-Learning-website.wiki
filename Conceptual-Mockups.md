@@ -111,12 +111,11 @@ Learning Environment Creation Form
 
 * The submission phase takes place in the channels created for their submission. For instance a member that has finished the first step- basics of sewing, will encounter quiz 1. The member will execute the sewing challenge and post the picture in the channel: "Quiz 1 submissions". Micarah, as well as other members can see the submission, comment and guide the person on their learning journey. 
 
-# **Persona 2_Scenario 2 (Live Webinars)**
+# **Persona 2_Scenario 2 (Co-learning)**
 
 * Micarah and other members of the learning environment decide to have weekly online meetings/live webinars. 
-* These meetings will be like an in-class practice of sewing techniques.
-* Members will click on `live webinar` section, which will take them to this page, devoted for the experience of learning together.
-* Lecturers can communicate audio-visually, may unmute themselves and open webcams. They can also share screen, by the reach of a button.
-* The real time voice, webcam footage, shared screen footage and chat messages can be displayed by the members. Additionally all of these are recorded, and can be reached by the offline learners, after the online session is over.
-* If the Lecturer grants permission, the members can be unmuted (join with microphones) or can open webcams. Otherwise, they will only have access to the chat, and ask their questions in writing. 
+* These meetings will be like an collaborative practice of sewing techniques.
+* Members will click on `Co-learning` section, which will take them to this page, devoted for the experience of learning together.
+* Members can communicate, by chatting. They can also share images of their progress and ask questions, or ask for critiques.
+* The posted material will remain for any person who would have the same question.
 
