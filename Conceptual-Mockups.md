@@ -51,6 +51,7 @@
 |Location|Boston, USA|
 |Area of expertise|Electrical Engineering, 3d printing|
 |Area of interest|Movies, Psychology, Critisim, Analysis, Writing, Reading|
+
 Profile Page Form
 
 * Then he clicks on the learning environment he found before. Now, he can see a `join` button, and becomes a member of the group. This group is public therefore he does not need to wait for approval. 
