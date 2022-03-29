@@ -73,40 +73,22 @@ Profile Page Form
 
 * He uses the search engine one more time and looks for "3d printing"
 
-* Unfortunately, there is no such a learning environment, and he decides to create it himself
+* Unfortunately, there is no such a learning environment, and he decides to create it himself. He goes to the `"Create Learning Environment"` page, and comes across to another form.
 
 |**Fields** | **User Input** |
 |:----------|:---------------------------|
-|Title (Optional)|Everybody can practice Yoga!|
-|Body|I'm a certified yoga teacher with more than 500 hours of training. Would you like to take private yoga lessons?|
-|Choose Service Category (Drop-down list)|Lesson|
-Profile Page Form
+|Title of the Learning Environment|3D Printing Enthusiasts|
+|Privacy choice|Public|
+|Description|Learning Environment for 3D Printing Enthusiasts worldwide|
+|Add Channels (option to add more +)|Roadmap, General (mandatory chanells required by system); Doğan adds additional channels: "3d printed architecture examples", "My 3d printed objects" (for members to share their own prints)|
 
-* Then she realizes that she has more time for the yoga lessons and can extend the duration to 2 hours.
+Learning Environment Creation Form
 
-* She goes to the My Offers section, chooses her recent offer, and clicks on the Manage button.
+* He clicks on the `Create ` button.
 
-* She changes the duration from 1 hour to 2 hours.
+* Later that day, the new learning page is joined by its first members. Doğa chats with them through DM's and they start filling the learning environment with new channels and new, appropriate, good-quality, learning materials(books, videos, images, diagrams, texts) posted on those channels.
 
-* She clicks on the Submit button.
-
-* Two days later, she receives an email saying that there's a request for her offer.
-
-* When she checks the My Offers section, she sees that the status of her offer has changed to "accepted".
-
-* She checks the profile of the person who accepted the offer and sends her a message for confirmation and further details.
-
-* At the agreed time, she goes to her student's house and the lesson lasts for two hours.
-
-* After the lesson, the student logs in to the system, goes to her profile, and in the Services Received section confirms that the service is completed and lasted for two hours.
-
-* Blair logs in to the system and confirms the duration of the service as two hours.
-
-* After her confirmation, the system transfers 2 time credits from the student's account to Blair's account.
-
-* The student likes his lessons very much and rates her service as 5-star in the Services Received section.
-
-* She also writes a comment in the same section as "Blair is a great teacher, blah blah.."
+* Doğan pins up the most useful resources for each channel
 
 ***
 
