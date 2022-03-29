@@ -18,19 +18,7 @@
 
 * She logs in with her username and password.
 
-* After the login a new menu is opened with the following tags.
-
-* * `My Profile`
-
-** `Join a Community`
-
-* `Offer a Service`
-
-* `Post a Need`
-
-* `Create an Event`
-
-* `Create a Community`
+* After the login a new menu is opened with the following tags. * `My Profile` * `Join a Community` * `Offer a Service` * `Post a Need` * `Create an Event` * `Create a Community`
 
 * When she checks `My Profile` section, she sees that her account has been credited with 2 time hours as a welcome bonus.
 
