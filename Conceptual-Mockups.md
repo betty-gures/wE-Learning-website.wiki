@@ -63,9 +63,11 @@ Profile Page Form
 ***
 # **Scenario 3 (Create Learning Environment)**
 
-* Doğan is happy of the experience so far, but wants do further explore the application.
+* Doğan is happy of the experience so far, but wants to further explore the application.
 
-* 
+* He uses the search engine one more time and looks for "3d printing"
+
+* Unfortunately, there is no such a learning environment, and he decides to create it himself
 
 |**Fields** | **User Input** |
 |:----------|:---------------------------|
