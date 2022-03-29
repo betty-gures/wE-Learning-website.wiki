@@ -42,6 +42,7 @@
     * `Create new Learning Environments`
 
 * When he clicks on `My Profile` section, he sees that there are some available fields that he fills in.
+
 |**Fields** | **User Input** |
 |:----------|:---------------------------|
 |Profile Picture|X|
