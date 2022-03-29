@@ -55,7 +55,7 @@
 
 **Conceptual Mockups**
 
-* [Use-Case Model](https://github.com/betty-gures/SWE573-Spring22/wiki)
+* [Mockups](https://github.com/betty-gures/SWE573-Spring22/wiki)
 
 ***
 
