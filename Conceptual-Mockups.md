@@ -1,4 +1,4 @@
-**Scenario 1**
+# **Scenario 1**
 
 * Blaire is a certified yoga teacher. She lives in Istanbul, Kadıköy. She's employed by one of the most popular yoga schools in Istanbul. She's highly passionate about teaching yoga and wants to reach people who can't afford a membership in the yoga school. She does not have any morning yoga classes at weekends and decides to devote her spare time to helping others by giving free yoga lessons.
 
