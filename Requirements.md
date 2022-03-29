@@ -109,11 +109,11 @@ The private pages should be opened by people who have considerable amount of kno
 ## Membership and Registration:
 |**Requirements** | **Right** | **Wrong** | **Needs Edit** |
 |:------------------|:-----|:-------|:-----|
-|Authenticated users can add resources to the platform. Members, who are real people, form the community.||||
-|Guest users can monitor all of the learning subpages and their contents.||||
-|Guests shall be able to search for learning topics.||||
-|Guests shall not be able to see the members of the learning topic groups.||||
-|Guests shall not be able to add resources to the platform.||||
+|Authenticated users can add resources to the platform. Members, who are real people, form the community.|x|||
+|Guest users can monitor all of the learning subpages and their contents.|x|||
+|Guests shall be able to search for learning topics.|x|||
+|Guests shall not be able to see the members of the learning topic groups.|x|||
+|Guests shall not be able to add resources to the platform.|x|||
 |Guests shall not be able to create new learning topic subpages.||||
 |Guests shall see registration advice to the application.||||
 |In order to be authenticated, users should follow a sign-up process.||||
@@ -139,7 +139,7 @@ The private pages should be opened by people who have considerable amount of kno
 ## Administration of Platform:
 |**Requirements** |  **Right** | **Wrong** | **Needs Edit** |
 |:------------------|:-----|:-------|:-----|
-|A group of moderators will be assigned as admin at first.|x|||
+|A group of moderators will be assigned as admin at first.||||
 |Administrator user shall view and modify information for all registered users, all posted material on learning subpages created by users, view activities of other users.||||
 |Admin, as a superuser, shall get a notification, in order to decide on removing any posted material on learning subpages, if certain amount of people have flagged it as misinformation.||||
 |Admin shall remove a user from the community, in case of illegal activity repeated by her/him.||||
