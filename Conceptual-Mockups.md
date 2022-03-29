@@ -41,11 +41,29 @@
     * `Follow other wE-Learners`  
     * `Create new Learning Environments`
 
-* When he clicks on `My Profile` section, he sees that his account is empty .
+* When he clicks on `My Profile` section, he sees that there are some available fields that he fills in.
+|**Fields** | **User Input** |
+|:----------|:---------------------------|
+|Profile Picture|X|
+|Name Surname|Doğan Doğa|
+|Description|I'm a young academician|
+|Location|Boston, USA|
+|Area of expertise|Electrical Engineering, 3d printing|
+|Area of interest|Movies, Psychology, Critisim, Analysis, Writing, Reading|
+Profile Page Form
 
-* Then she clicks on Create an Offer and a page with the relevant fields is opened.
+* Then he clicks on the learning environment he found before. Now, he can see a `join` button, and becomes a member of the group. This group is public therefore he does not need to wait for approval. 
 
-* She provides the necessary information as below and clicks on the Submit button.
+* As a member, he is now able to see the other members of the learning environment. He checks out the profile of the user, whose paper he enjoyed reading.
+
+* He likes the profile page of the user, and sends a friend request, feeling lucky to have found a seemingly like-minded person.
+
+***
+# **Scenario 3 (Create Learning Environment)**
+
+* Doğan is happy of the experience so far, but wants do further explore the application.
+
+* 
 
 |**Fields** | **User Input** |
 |:----------|:---------------------------|
@@ -81,4 +99,4 @@ Profile Page Form
 * She also writes a comment in the same section as "Blair is a great teacher, blah blah.."
 
 ***
-# **Scenario 3**
+
