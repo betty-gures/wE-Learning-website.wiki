@@ -35,3 +35,5 @@
 |**Fields** | **User Input** |
 |:----------|:---------------------------|
 |Title (Optional)|Everybody can practice Yoga!|
+|Body|I'm a certified yoga teacher with more than 500 hours of training. Would you like to take private yoga lessons?|
+|Choose Service Category (Drop-down list)|Lesson|
