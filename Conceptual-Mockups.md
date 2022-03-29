@@ -105,8 +105,8 @@ Learning Environment Creation Form
 
 * Due to the reasons mentioned above, Micarah creates a new learning environment called "Creative Sewing". 
 
-* She is used to being followed and having fans, but she wants to see how many people would actually learn from her, therefore she is exited for this new experience.
+* She is used to being followed and having fans, but she wants to see how many people would actually learn from her, therefore she is exited for this new experience. She wants to include newcomers with no experience before, therefore creates a roadmap that starts with the very basics of sewing. 
 
-*
+* On "Creative Sewing", she addes channels like 
 
 # **Persona 2_Scenario 2 (Track progress of members)**
