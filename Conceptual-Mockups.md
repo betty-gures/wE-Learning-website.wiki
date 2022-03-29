@@ -80,7 +80,7 @@ Profile Page Form
 |Title of the Learning Environment|3D Printing Enthusiasts|
 |Privacy choice|Public|
 |Description|Learning Environment for 3D Printing Enthusiasts worldwide|
-|Add Channels (option to add more +)|Roadmap, General (mandatory chanells required by system); Doğan adds additional channels: "3d printed architecture examples", "My 3d printed objects" (for members to share their own prints)|
+|Add Channels (option to add more +)|Roadmap, General, Quizz (mandatory chanells required by system); Doğan adds additional channels: "3d printed architecture examples", "My 3d printed objects" (for members to share their own prints)|
 
 Learning Environment Creation Form
 
@@ -95,8 +95,11 @@ Learning Environment Creation Form
 ***
 # **Persona 2: Micarah Tewers, 26**
 
-* Micarah is a costume sewer, creator and fashion designer with a DIY style who likes to create everything from prom dresses to historical costumes to fairy tale outfits. 
+* Micarah is a costume sewer, creator and fashion designer with a DIY style who likes to create everything from prom dresses to historical costumes to fairy tale outfits. She is a YouTuber with a channel of 1.8 million subscribers. She has dressed up as characters from movies like Spider-Man, Pretty Woman, The Princess Bride and Frozen. She has a community of fans already, but wishes to have a more intimate relationship with people who share the same passions as she does like: Creative writing, Costume Designing, Sewing, Humor, Video content creation etc. She also wants to teach her skills to people who would like to go on a similar path as she does.
 
 # **Persona 2_Scenario 1 (Quiz system)**
 
-# **Persona 2_Scenario 2 (Setup Weekly Online Lessons)**
+* Due to the reasons mentioned above, Micarah creates a new learning environment called "Creative Sewing". 
+* She wants to see how many people would actually learn from her.
+
+# **Persona 2_Scenario 2 (Track progress of members)**
