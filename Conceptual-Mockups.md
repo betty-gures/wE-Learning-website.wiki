@@ -10,9 +10,15 @@
 
 * He goes to the home page, that includes a search bar and types "Movie Criticism Psychology". As a result he finds the following learning environments: "MIT Movie Club", "Movie Lovers Worldwide", "Movie Analysis in Psychology" 
 
-* He likes the suggestions and clicks on "MIT Movie Club". He can see a bunch of titles, the posted materials- ranging from , 
+* He likes the suggestions and clicks on "MIT Movie Club". He can see a bunch of channel titles: `"Announcements"`, `"RoadMap"`, `"Weekly Meeting Highlights"`, `"General"`, `"Share-out"`, `"Society"`. He clicks on `"RoadMap"` and sees that each week, members of this group are analyzing one movie (some weeks they have two options and members can choose). 
+* Members also organize a weekly event for watching that movie together, afterwards they write criticism papers and post them on the `"Share-out"` channel. 
+* Doğan clicks on the `"Share-out"` channel. To his luck, that week's movie was the Harry Potter and he can find a bunch of posted papers on this topic. He is particularly interested in one paper that has done the psychological analysis in jungian perspective. 
+* Doğan loves this post, and is very curious about the person who posted this article. He can see the name of the writer, but when he wants to access the profile page to know more about him, he can not access (as he entered the web application as a guest). Therefore, Doğan decides to sign up to wE-Learning.
 
- the necessary information and creates an account. 
+***
+# **Scenario 2 (Login)**
+
+* Doğan is ready to provide the necessary information and create an account; He clicks on  
 
 * As the final step, she checks `Agree` on terms and conditions.
 
@@ -70,4 +76,4 @@ Login Form
 * She also writes a comment in the same section as "Blair is a great teacher, blah blah.."
 
 ***
-# **Scenario 2**
+# **Scenario 3**
