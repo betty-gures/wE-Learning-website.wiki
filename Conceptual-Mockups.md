@@ -109,6 +109,6 @@ Learning Environment Creation Form
 
 * The roadmap comes with certain milestones, and Micarah designes a quiz for each of these milestones. The quiz system can be a multiple choice question, or might require a submission. As sewing is a practical knowhow, micarah mostly prepares submission kind of quizzes.
 
-* The submission phase takes place  
+* The submission phase takes place in the channels created for their submission. For instance a member that has finished the first step- basics of sewing, will encounter quiz 1. The member will execute the sewing challenge and post the picture in the channel: "Quiz 1 submissions". Micarah, as well as other members can see the submission, comment and guide the person on their learning journey. 
 
 # **Persona 2_Scenario 2 (Track progress of members)**
