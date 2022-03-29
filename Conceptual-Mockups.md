@@ -6,9 +6,9 @@
 
 * As a newbie abroad, he is searching for a platform on the web where he can find like-minded fellows. He would like to befriend such people both in person and online.
 
-* He comes across to the wE-Learning platform, and after reading the informative material about how the system works on the landing page, he feels interested and wants to learn more, therefore continues as a guest.
+* He comes across to the wE-Learning platform, and after reading the informative material about how the system works on the **landing page**, he feels interested and wants to learn more, therefore continues as a guest.
 
-* He goes to the home page, that includes a search bar and types "Movie Criticism Psychology". As a result he finds the following learning environments: "MIT Movie Club", "Movie Lovers Worldwide", "Movie Analysis in Psychology" 
+* He goes to the **home page**, that includes a search bar and types "Movie Criticism Psychology". As a result he finds the following learning environments: "MIT Movie Club", "Movie Lovers Worldwide", "Movie Analysis in Psychology" 
 
 * He likes the suggestions and clicks on "MIT Movie Club". He can see a bunch of channel titles: `"Announcements"`, `"RoadMap"`, `"Weekly Meeting Highlights"`, `"General"`, `"Share-out"`, `"Society"`. He clicks on `"RoadMap"` and sees that each week, members of this group are analyzing one movie (some weeks they have two options and members can choose). 
 * Members also organize a weekly event for watching that movie together, afterwards they write criticism papers and post them on the `"Share-out"` channel. 
