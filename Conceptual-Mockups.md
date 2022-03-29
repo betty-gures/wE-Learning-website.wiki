@@ -56,7 +56,7 @@
 |Description|I'm a young academician|
 |Location|Boston, USA|
 |Area of expertise|Electrical Engineering, 3d printing|
-|Area of interest|Movies, Psychology, Critisim, Analysis, Writing, Reading|
+|Area of interest|Movies, Psychology, Critisim, Analysis, Writing, Reading                                                  |
 
 Profile Page Form
 
