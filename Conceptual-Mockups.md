@@ -1,10 +1,16 @@
-# **Scenario 1 (First encounter)**
+# **Persona 1: Doğan Doğa**
 
 * Doğan is a passionate young academician. Originally, he is from Turkey, and has a very successful background. He has graduated from İst. Erkek Lisesi as the best student after which he has shown great success in University entry exams. He graduated from Boğaziçi Universty EE department and recently started pursuing his masters at MIT, on a full scholarship. 
 * Besides all the fancy titles and incredible success stories, Doğan is a person who really enjoys learning and spending his time in the library. Professionally, he is particularly interested in 3d printing. As a hobby, he enjoys to watch movies and speculate of the psychological meanings behind it (additionally, he is a Potterhead). He likes to read about movie criticism, modern psychology and related literature like J. Campbell, Jung and Freud. 
 * At the moment he lives in Boston, in MIT Campus. He's employed as a research assistant, and his program allows him considerable amount of spare time to devote to his hobbies. 
 
 * As a newbie abroad, he is searching for a platform on the web where he can find like-minded fellows. He would like to befriend such people both in person and online.
+
+***
+
+# **Persona 1_Scenario 1 (First encounter)**
+
+
 
 * He comes across to the wE-Learning platform, and after reading the informative material about how the system works on the **landing page**, he feels interested and wants to learn more, therefore continues as a guest.
 
@@ -16,7 +22,7 @@
 * Doğan loves this post, and is very curious about the person who posted this article. He can see the name of the writer, but when he wants to access the profile page to know more about him, he can not access (as he entered the web application as a guest). Therefore, Doğan decides to sign up to wE-Learning.
 
 ***
-# **Scenario 2 (Login)**
+# **Persona 1_Scenario 2 (Login)**
 
 * Doğan is ready to provide the necessary information and create an account; He returns to the home page and than clicks on sign-up. 
 
@@ -61,7 +67,7 @@ Profile Page Form
 * He likes the profile page of the user, and sends a friend request, feeling lucky to have found a seemingly like-minded person.
 
 ***
-# **Scenario 3 (Create Learning Environment)**
+# **Persona 1_Scenario 3 (Create Learning Environment)**
 
 * Doğan is happy of the experience so far, but wants to further explore the application.
 
