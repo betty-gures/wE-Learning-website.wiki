@@ -1,6 +1,8 @@
 # **Scenario 1**
 
-* Jasmin is a certified yoga teacher. She lives in Istanbul, Kadıköy. She's employed by one of the most popular yoga schools in Istanbul. She's highly passionate about teaching yoga and wants to reach people who can't afford a membership in the yoga school. She does not have any morning yoga classes at weekends and decides to devote her spare time to helping others by giving free yoga lessons.
+* Doğan is a passionate young academician. Originally, he is from Turkey, and has a very successful background. He has graduated from İst. Erkek Lisesi as the best student after which he has shown great success in University entry exams. He graduated from boğaziçi Universty EE department and now is pursuing his masters at MIT, on a full scholarship. 
+* Besides all the fancy titles and incredible success stories, Doğan is a person who really enjoys learning and spending his time in the library. Professionally, he is particularly interested in 3d printing. As a hobby, he enjoys to watch movies and speculate of the psychological meanings behind it (additionally, he is a Potterhead). He likes to read about movie criticism, modern psychology and related literature like J. Campbell, Jung and Freud. 
+* At the moment he lives in Boston, in MIT Campus. He's employed as a research assistant, and his program allows him considerable amount of spare time to devote to his hobbies. She's highly passionate about teaching yoga and wants to reach people who can't afford a membership in the yoga school. She does not have any morning yoga classes at weekends and decides to devote her spare time to helping others by giving free yoga lessons.
 
 * While searching for a platform on the web where she can publish an ad for her free yoga lessons, she comes across a website where people exchange services.
 
