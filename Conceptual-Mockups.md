@@ -31,3 +31,7 @@
 * Then she clicks on Create an Offer and a page with the relevant fields is opened.
 
 * She provides the necessary information as below and clicks on the Submit button.
+
+|**Fields** | **User Input** |
+|:----------|:---------------|
+|Title (Optional)|Everybody can practice Yoga!|
