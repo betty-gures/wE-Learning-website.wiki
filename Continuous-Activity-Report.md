@@ -30,3 +30,12 @@
 * started by writing the notes taken during lesson on the "lecture notes" wiki page
 * created mockups of hypothetical users, and thought through their experiences
 * documented the mockups in the wiki page 
+
+***
+# Week 5:
+* Preparation for the milestone set to 5th of April with following deliverables:
+    *D-1 Software Requirements Specification
+    *D-2 Software Designs
+    *D-3 Project Plan
+    *D-4 Milestone report
+* Preparation of delivering a functioning code- following tutorial 
