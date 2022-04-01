@@ -34,8 +34,8 @@
 ***
 # Week 5:
 * Preparation for the milestone set to 5th of April with following deliverables:
-    *D-1 Software Requirements Specification
-    *D-2 Software Designs
-    *D-3 Project Plan
-    *D-4 Milestone report
+    * D-1 Software Requirements Specification
+    * D-2 Software Designs
+    * D-3 Project Plan
+    * D-4 Milestone report
 * Preparation of delivering a functioning code- following tutorial 
