@@ -1,6 +1,6 @@
-### Landing Page
+# Landing Page
 ![image](https://user-images.githubusercontent.com/60520606/161613647-4e22e27e-3ebd-46a1-84e1-3e46fcc4bc3a.png)
+***
+# Register Page
 
-### Register Page
-
-### Login Page
+# Login Page
