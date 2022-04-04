@@ -12,3 +12,6 @@
 # Profile Page
 ![image](https://user-images.githubusercontent.com/60520606/161627673-80d35c23-263c-464f-95bd-5da67d71f1f1.png)
 ***
+# Home Page when Logged in
+![image](https://user-images.githubusercontent.com/60520606/161647630-7a1686f0-edf1-4124-ae6a-7e5f062c4cc9.png)
+***
