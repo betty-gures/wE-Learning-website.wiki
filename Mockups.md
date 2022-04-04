@@ -1,12 +1,11 @@
 # Landing Page
-![image](https://user-images.githubusercontent.com/60520606/161613647-4e22e27e-3ebd-46a1-84e1-3e46fcc4bc3a.png)
+![image](https://user-images.githubusercontent.com/60520606/161621550-03e5a41c-8de3-40ed-9ff0-81565564f598.png)
 ***
 
 # Register Page
-![image](https://user-images.githubusercontent.com/60520606/161621312-ebe26c11-6a4b-4bee-b66f-b17bb8496990.png)
-
+![image](https://user-images.githubusercontent.com/60520606/161621447-cd4e4e06-ee34-46f8-b8ff-ae3675b4c613.png)
 ***
 
 # Login Page
-![image](https://user-images.githubusercontent.com/60520606/161621016-f0800a51-364e-40fb-9f2f-1046c73a7993.png)
+![image](https://user-images.githubusercontent.com/60520606/161621503-7f568f05-ccf9-4454-947e-dd8743c78132.png)
 ***
