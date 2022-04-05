@@ -147,7 +147,6 @@ The private pages should be opened by people who have considerable amount of kno
 |Admins shall be able to manually remove a user.||||
 |Admins shall be able to solve the software related problems.||||
 |Admins shall be able to see all the private details of each user.||||
-|A mechanism to report unwanted behaviour of users, misinformation and admin is required.||||
 
 ## Features of System:
 |**Platform Principles** |  **Right** | **Wrong** | **Needs Edit** |
