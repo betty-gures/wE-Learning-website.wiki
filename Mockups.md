@@ -32,9 +32,11 @@
 ***
 
 # Learning Subcategory Pages
-* She desires to start learning colors, by learning light colors first.
+* She clicks on the third subtopic and goes to a "main" page of the subcategory where she can see a mini-roadmap, all colearning environments and all quizzes related to the subcategory.
 
 ![image](https://user-images.githubusercontent.com/60520606/161706047-f440cf5a-5e8c-442c-b535-8b82e40d7224.png)
+
+* She desires to start learning colors, by learning light colors first. Therefore her journey starts on the mini-roadmap as well. On this page she can only see the relevant colearning environments and quizes.
 
 ![image](https://user-images.githubusercontent.com/60520606/161707695-e3a78dbe-0c2e-499c-920b-01e61f5296ff.png)
 
