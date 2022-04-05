@@ -33,6 +33,7 @@
 
 # Learning Subcategory Pages
 * She desires to start learning colors, by learning light colors first.
+
 ![image](https://user-images.githubusercontent.com/60520606/161706047-f440cf5a-5e8c-442c-b535-8b82e40d7224.png)
 
 ![image](https://user-images.githubusercontent.com/60520606/161707695-e3a78dbe-0c2e-499c-920b-01e61f5296ff.png)
