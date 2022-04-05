@@ -27,7 +27,7 @@
 ***
 # Collaborative Learning Page
 ![image](https://user-images.githubusercontent.com/60520606/161712018-a904e6ae-83b3-437c-b8a5-a1828fd18755.png)
-
 ***
 # Q&A Page
+![image](https://user-images.githubusercontent.com/60520606/161717330-e697ec4a-56f0-42e4-aa6b-d6b5b0e15369.png)
 ***
