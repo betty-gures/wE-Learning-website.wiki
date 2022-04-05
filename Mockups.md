@@ -19,7 +19,9 @@
 ![image](https://user-images.githubusercontent.com/60520606/161655779-974c05dd-f034-461c-ab4c-5245f60b951b.png)
 ***
 
-# Learning Subcategory Page
+# Learning Subcategory Pages
+![image](https://user-images.githubusercontent.com/60520606/161706047-f440cf5a-5e8c-442c-b535-8b82e40d7224.png)
+
 ***
 # Collaborative Learning Page
 ***
