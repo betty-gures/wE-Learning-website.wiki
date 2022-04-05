@@ -18,3 +18,8 @@
 # Main Learning Page
 ![image](https://user-images.githubusercontent.com/60520606/161655779-974c05dd-f034-461c-ab4c-5245f60b951b.png)
 ***
+
+# Learning Subcategory Page
+***
+# Collaborative Learning Page
+***
