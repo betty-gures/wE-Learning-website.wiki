@@ -68,6 +68,7 @@
 * [Diagrams](https://github.com/betty-gures/SWE573-Spring22/wiki/Diagrams) 
 * [Use Case Diagram](https://github.com/betty-gures/SWE573-Spring22/wiki/Diagrams#use-case-diagram) 
 * [Class Diagram](https://github.com/betty-gures/SWE573-Spring22/wiki/Diagrams#class-diagram)
+* [Sequence Diagram](https://github.com/betty-gures/SWE573-Spring22/wiki/Diagrams#sequence-diagram)
 
 ***
 
