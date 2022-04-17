@@ -41,7 +41,7 @@
 * Preparation of delivering a functioning code- following tutorial 
 
 ***
-# Week 5:
+# Week 6:
 * Project planning and Preparation for the next milestone, MVP2 set to 19th of April.
 * The MVP2 will mark the start of the implementation phase. The first prototype with basic functionalities will be delivered.
 * The basic features below will be included to the web app:
