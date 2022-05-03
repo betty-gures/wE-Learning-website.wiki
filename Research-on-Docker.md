@@ -64,6 +64,4 @@ You need 3 files to containerize your project.
 
   `docker exec -it YOURAPP bash`  
 
-* Same logic for reaching Postgres Image
 
-   `docker exec -it pgdb bash ` 
