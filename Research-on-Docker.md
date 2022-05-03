@@ -26,7 +26,7 @@ You need 3 files to containerize your project.
    ` RUN pip install -r requirements.txt`     
 
 * **docker-compose.yml** : If you have dependencies between different images, you need to create docker-compose file. In this case, MySQL is required 
-   * services: all containers should be defined here. (In our example, sharity and pgdb)
+   * services: all containers should be defined here. 
    * build: This defines location of build file that image needs to be build (location of Dockerfile: "." means same directory)
    * container_name: Name of the container we will interrelate
    * command: Script to run at this container
