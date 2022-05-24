@@ -25,7 +25,7 @@
 * [Research on Wikidata](https://github.com/betty-gures/SWE573-Spring22/wiki/Research-on-Wikidata)
 * [Research on Docker](https://github.com/betty-gures/SWE573-Spring22/wiki/Research-on-Docker)
 * [Research on Unit Testing](https://github.com/betty-gures/SWE573-Spring22/wiki/Unit-Testing)
-
+* [Research on Deployment](https://github.com/betty-gures/SWE573-Spring22/wiki/Research-on-Deployment)
 ***
 
 
