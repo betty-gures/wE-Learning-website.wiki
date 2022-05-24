@@ -45,8 +45,13 @@ D. `docker-compose up`
 E. to. TO STOP THE APP: `docker-compose down`
 
 **RESOURCES:**
-https://medium.com/coder-life/how-to-build-a-website-by-using-aws-e3a5befac4de
-https://medium.com/coder-life/practice-2-host-your-website-on-github-pages-39229dc9bb1b
-https://medium.com/appgambit/part-1-running-docker-on-aws-ec2-cbcf0ec7c3f8
-https://medium.com/@umairnadeem/deploy-to-aws-using-docker-compose-simple-210d71f43e67
-https://www.youtube.com/watch?v=f52IOtTqcP8
+
+* https://medium.com/coder-life/how-to-build-a-website-by-using-aws-e3a5befac4de
+
+* https://medium.com/coder-life/practice-2-host-your-website-on-github-pages-39229dc9bb1b
+
+* https://medium.com/appgambit/part-1-running-docker-on-aws-ec2-cbcf0ec7c3f8
+
+* https://medium.com/@umairnadeem/deploy-to-aws-using-docker-compose-simple-210d71f43e67
+
+* https://www.youtube.com/watch?v=f52IOtTqcP8
