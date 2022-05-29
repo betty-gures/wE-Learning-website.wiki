@@ -7,7 +7,7 @@ This wiki is made for SWE 573 course assignment. Here, Betül Güreş is documen
 ***
 
 
-
+### [Project Link](http://ec2-52-204-191-145.compute-1.amazonaws.com/social/)
 
 ### Project description
 
