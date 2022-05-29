@@ -55,24 +55,61 @@
 
 ***
 # Week 7:
+* Started implementing the deliverables of MVP2
+* Implemented:
+    * Landing Page
+    * Registration
+    * Login
+    * Logout
 
 ***
 # Week 8:
+* Continued implementing the deliverables of MVP2
+* Implemented:
+    * Posts, Likes, Dislikes
+    * Profile Page
+    * Followers
+    * User Search
 
 ***
 # Week 9:
+* Continued implementing the deliverables of MVP2
+* Implemented:
+    * Commenting Posts
+    * Reply Post Comments 
+    * Posting Images
+    * User Search
+    * Notifications
 
 ***
 # Week 10:
+* Finalised implementing the deliverables of MVP2
+   * Messaging
+   * Tags in Comments
+   * Searching Tags
+   * Repost Existing Post
 
 ***
 # Week 11:
+* Started implementing the deliverables of MVP3
+   * Learned how to edit ready template
+   * Created Learning Environments(in backend)
+   * Created Categories (in backend)
+
 
 ***
 # Week 12:
+* Continued implementing the deliverables of MVP3
+   * Integrated a Learning Environment into the template
+   * Created a loop in Html to see all Learning Environments on main page
+   * Created a static about us page with template
+   * Created simple Category Page 
+   * Dockerised and Deployed the webapp
 
 ***
 # Week 13:
+* Continued implementing the deliverables of MVP3
+   * 
 
 ***
 # Week 14:
