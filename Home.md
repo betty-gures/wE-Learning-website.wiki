@@ -32,7 +32,7 @@ This project is about developing a **platform** where people can _learn_, _teach
 
 5. Fifth step is to **dockerize** and **deploy** the final project.
 
-6. Final step is to **submit final deliverables**
+6. Final step is to submit the **final deliverables**
 
 
 
