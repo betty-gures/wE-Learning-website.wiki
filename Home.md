@@ -5,13 +5,14 @@
 This wiki is made for SWE 573 course assignment. Here, Betül Güreş is documenting the **important notes**, and **project essentials**.
 
 ### [Project Link](http://ec2-52-204-191-145.compute-1.amazonaws.com)
+![image](https://user-images.githubusercontent.com/60520606/159118728-18c1c14d-97fe-4682-a17f-e947543c4a59.png)
 
 ***
 
 
 
 
-### Project description
+### Project Description
 
 ![image](https://user-images.githubusercontent.com/60520606/159118749-b28efba2-a36c-40f0-8944-c3fda1c93c39.png)
 
