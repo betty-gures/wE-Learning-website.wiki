@@ -30,7 +30,9 @@ This project is about developing a **platform** where people can _learn_, _teach
 
 4. Forth step is the **implementation** phase.
 
-5. And the last step is to **dockerize** the final project.
+5. Fifth step is to **dockerize** and **deploy** the final project.
+
+6. Final step is to **submit final deliverables**
 
 
 
