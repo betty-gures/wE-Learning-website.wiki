@@ -54,19 +54,19 @@
     * Dockerization
 
 ***
-# Week 6:
+# Week 7:
 
 ***
-# Week 6:
+# Week 8:
 
 ***
-# Week 6:
+# Week 9:
 
 ***
-# Week 6:
+# Week 10:
 
 ***
-# Week 6:
+# Week 11:
 
 ***
-# Week 6:
+# Week 12:
