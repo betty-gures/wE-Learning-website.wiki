@@ -100,16 +100,28 @@
 ***
 # Week 12:
 * Continued implementing the deliverables of MVP3
-   * Integrated a Learning Environment into the template
+   * Integrated Learning Environments into the template
    * Created a loop in Html to see all Learning Environments on main page
    * Created a static about us page with template
    * Created simple Category Page 
    * Dockerised and Deployed the webapp
+   * Prepared and presented a scenario for in class demo
 
 ***
 # Week 13:
-* Continued implementing the deliverables of MVP3
-   * 
+* Finalised implementing the deliverables of MVP3
+   * Further Developed the Learning Environments
+   * Added buttons to Learning Environments to reach other related parts
+   * Added Glossary Feature
+   * Added Quiz Feature(very simplified)
+   * Transformed the project part where users can post into a colearning page
+   * Each Learning Environment has a corresponding Colearning page
+   * Created simple solution using the Tag system in colearning page to create Q&A functionality
+   * Worked on bugfixes 
 
 ***
 # Week 14:
+* Worked on the Final Delivarables
+   * Delivered Final Report
+   * Delivered finalised and deployed Webapp link
+   * Delivered 5 min demo video 
