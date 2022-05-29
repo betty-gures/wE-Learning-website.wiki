@@ -52,3 +52,21 @@
     * User Notifications 
     * Likes and Dislikes 
     * Dockerization
+
+***
+# Week 6:
+
+***
+# Week 6:
+
+***
+# Week 6:
+
+***
+# Week 6:
+
+***
+# Week 6:
+
+***
+# Week 6:
