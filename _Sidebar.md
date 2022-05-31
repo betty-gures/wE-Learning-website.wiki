@@ -5,7 +5,7 @@
 
 **Wiki [Home](https://github.com/betty-gures/SWE573-Spring22/wiki)**
 
-**[Final Deliverables](https://github.com/betty-gures/SWE573-Spring22/wiki/Final-Deliverables)**
+* **[Final Deliverables](https://github.com/betty-gures/SWE573-Spring22/wiki/Final-Deliverables)**
 
 
 ***
