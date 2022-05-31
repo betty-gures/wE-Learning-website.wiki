@@ -4,4 +4,4 @@
 
 * [Final Release](https://github.com/betty-gures/SWE573-Spring22/releases/tag/v0.9)
 
-* [Zip folder including all deliverables above](https://drive.google.com/drive/u/0/folders/1PlgaskTqgoTePHHWYisTAIEHElprXziK)
+* [Zip Folder including the Deliverables above](https://drive.google.com/drive/u/0/folders/1PlgaskTqgoTePHHWYisTAIEHElprXziK)
